@@ -11,8 +11,6 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | ListenAsync() |  | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) |  | 
 | `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 
@@ -25,20 +23,10 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | _maxPacketSize | _maxPacketSize | 
-
-
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | ListenAsync() |  | 
-| `void` | OnDispose(`Boolean` disposing) |  | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) |  | 
 | `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 

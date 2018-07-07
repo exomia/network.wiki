@@ -7,20 +7,10 @@ public abstract class Exomia.Network.TCP.TcpServerApmBase<TServerClient>
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | _maxPacketSize | _maxPacketSize | 
-
-
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | ListenAsync() |  | 
-| `void` | OnAfterClientDisconnect(`Socket` arg0) |  | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) |  | 
 | `SendError` | SendTo(`Socket` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 
@@ -33,20 +23,10 @@ public abstract class Exomia.Network.TCP.TcpServerEapBase<TServerClient>
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | _maxPacketSize | _maxPacketSize | 
-
-
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | ListenAsync() |  | 
-| `void` | OnAfterClientDisconnect(`Socket` arg0) |  | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) |  | 
 | `SendError` | SendTo(`Socket` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 

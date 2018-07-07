@@ -7,14 +7,6 @@ public class Exomia.Network.ClientApm
 
 ```
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) |  | 
-| `void` | ReceiveAsync() |  | 
-
-
 ## `ClientBase`
 
 A TCP/UDP-Client base
@@ -23,14 +15,6 @@ public abstract class Exomia.Network.ClientBase
     : IClient, IDisposable
 
 ```
-
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Socket` | _clientSocket |  | 
-| `Byte` | _state |  | 
-
 
 Properties
 
@@ -54,16 +38,10 @@ Methods
 | --- | --- | --- | 
 | `void` | AddCommand(`UInt32` commandid, `DeserializePacket<Object>` deserialize) | add a command | 
 | `void` | AddDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | add a data received callback | 
-| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) |  | 
 | `Boolean` | Connect(`SocketMode` mode, `IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) |  | 
 | `Boolean` | Connect(`SocketMode` mode, `String` serverAddress, `Int32` port, `Int32` timeout = 10) |  | 
 | `void` | Disconnect() |  | 
-| `void` | Disconnect(`DisconnectReason` reason) |  | 
 | `void` | Dispose() |  | 
-| `void` | Finalize() | ClientBase destructor | 
-| `void` | HandleReceive(`Byte[]` buffer, `Int32` bytesTransferred) | call to handle a incomming request | 
-| `void` | OnDispose(`Boolean` disposing) | OnDispose | 
-| `void` | ReceiveAsync() |  | 
 | `void` | RemoveCommand(`UInt32` commandid) | remove a command | 
 | `void` | RemoveDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | remove a data received callback | 
 | `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
@@ -86,14 +64,6 @@ Methods
 | `Task<Response<PING_STRUCT>>` | SendRPing() |  | 
 
 
-Static Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte` | RECEIVE_FLAG |  | 
-| `Byte` | SEND_FLAG |  | 
-
-
 ## `ClientEap`
 
 A TCP/UDP-Client build with the "Event-based Asynchronous Pattern" (EAP)
@@ -102,14 +72,6 @@ public class Exomia.Network.ClientEap
     : ClientBase, IClient, IDisposable
 
 ```
-
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) |  | 
-| `void` | ReceiveAsync() |  | 
-
 
 ## `CLIENTINFO_STRUCT`
 
@@ -307,16 +269,6 @@ public abstract class Exomia.Network.ServerBase<T, TServerClient>
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Dictionary<T, TServerClient>` | _clients | Dictionary{T, TServerClient} | 
-| `Socket` | _listener | Socket | 
-| `Int32` | _port | port | 
-| `Byte` | _state | state | 
-
-
 Properties
 
 | Type | Name | Summary | 
@@ -338,17 +290,7 @@ Methods
 | --- | --- | --- | 
 | `void` | AddCommand(`UInt32` commandid, `DeserializePacket<Object>` deserialize) | add a command | 
 | `void` | AddDataReceivedCallback(`UInt32` commandid, `ClientDataReceivedHandler<T, TServerClient>` callback) | add a data received callback | 
-| `Boolean` | CreateServerClient(`T` arg0, `TServerClient&` serverClient) | Create a new ServerClient than a client connects | 
-| `void` | DeserializeData(`T` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | call to deserialize the data async | 
 | `void` | Dispose() |  | 
-| `void` | Finalize() | ServerBase destuctor | 
-| `void` | InvokeClientDisconnect(`T` arg0, `DisconnectReason` reason) | needs to be called than a client is disconnected | 
-| `void` | ListenAsync() |  | 
-| `void` | OnAfterClientDisconnect(`T` arg0) | called after `Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network.DisconnectReason)`. | 
-| `void` | OnClientConnected(`T` arg0) | called than a new client is connected | 
-| `void` | OnClientDisconnected(`T` arg0, `DisconnectReason` reason) | called then the client is connected | 
-| `void` | OnDispose(`Boolean` disposing) | OnDispose | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) | called than a server wants to run | 
 | `Boolean` | RemoveCommand(`UInt32` commandid) | remove a command | 
 | `void` | RemoveDataReceivedCallback(`UInt32` commandid, `ClientDataReceivedHandler<T, TServerClient>` callback) | remove a data received callback | 
 | `Boolean` | Run(`Int32` port) |  | 
@@ -360,15 +302,6 @@ Methods
 | `void` | SendToAll(`UInt32` commandid, `ISerializable` serializable) |  | 
 
 
-Static Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | CLOSE_TIMEOUT |  | 
-| `Byte` | RECEIVE_FLAG |  | 
-| `Byte` | SEND_FLAG |  | 
-
-
 ## `ServerClientBase<T>`
 
 ServerClientBase{T} class
@@ -376,13 +309,6 @@ ServerClientBase{T} class
 public abstract class Exomia.Network.ServerClientBase<T>
 
 ```
-
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `T` | _arg0 | Socket|Endpoint | 
-
 
 Properties
 
@@ -399,14 +325,6 @@ Events
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `ClientInfoHandler<ServerClientBase<T>, T>` | ClientInfoChanged | called than the client info is changed | 
-
-
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | SetClientInfo(`Object` info) |  | 
-| `void` | SetLastReceivedPacketTimeStamp() |  | 
 
 
 ## `SocketMode`
