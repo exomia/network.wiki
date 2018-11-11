@@ -1,3 +1,21 @@
+## `UdpClientApm`
+
+A UDP-Client build with the "Asynchronous Programming Model" (APM)
+```csharp
+public class Exomia.Network.UDP.UdpClientApm
+    : ClientBase, IClient, IDisposable
+
+```
+
+## `UdpClientEap`
+
+A UDP-Client build with the "Event-based Asynchronous Pattern" (EAP)
+```csharp
+public class Exomia.Network.UDP.UdpClientEap
+    : ClientBase, IClient, IDisposable
+
+```
+
 ## `UdpServerApmBase<TServerClient>`
 
 A UDP-Server build with the "Asynchronous Programming Model" (APM)

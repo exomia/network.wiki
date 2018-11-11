@@ -1,12 +1,3 @@
-## `ClientApm`
-
-A TCP/UDP-Client build with the "Asynchronous Programming Model" (APM)
-```csharp
-public class Exomia.Network.ClientApm
-    : ClientBase, IClient, IDisposable
-
-```
-
 ## `ClientBase`
 
 A TCP/UDP-Client base
@@ -29,7 +20,7 @@ Events
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `DisconnectedHandler` | Disconnected | called than the client is Disconnected | 
-| `Action<PING_STRUCT>` | Ping | called than a ping is received | 
+| `Action<PingPacket>` | Ping | called than a ping is received | 
 
 
 Methods
@@ -38,8 +29,8 @@ Methods
 | --- | --- | --- | 
 | `void` | AddCommand(`UInt32` commandid, `DeserializePacket<Object>` deserialize) | add a command | 
 | `void` | AddDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | add a data received callback | 
-| `Boolean` | Connect(`SocketMode` mode, `IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) |  | 
-| `Boolean` | Connect(`SocketMode` mode, `String` serverAddress, `Int32` port, `Int32` timeout = 10) |  | 
+| `Boolean` | Connect(`IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) |  | 
+| `Boolean` | Connect(`String` serverAddress, `Int32` port, `Int32` timeout = 10) |  | 
 | `void` | Disconnect() |  | 
 | `void` | Dispose() |  | 
 | `void` | RemoveCommand(`UInt32` commandid) | remove a command | 
@@ -61,32 +52,7 @@ Methods
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
-| `Task<Response<PING_STRUCT>>` | SendRPing() |  | 
-
-
-## `ClientEap`
-
-A TCP/UDP-Client build with the "Event-based Asynchronous Pattern" (EAP)
-```csharp
-public class Exomia.Network.ClientEap
-    : ClientBase, IClient, IDisposable
-
-```
-
-## `CLIENTINFO_STRUCT`
-
-CLIENTINFO_STRUCT
-```csharp
-public struct Exomia.Network.CLIENTINFO_STRUCT
-
-```
-
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int64` | ClientID | ClientID | 
-| `String` | ClientName | ClientName (64) | 
+| `Task<Response<PingPacket>>` | SendRPing() |  | 
 
 
 ## `CommandID`
@@ -106,21 +72,6 @@ Static Fields
 | `UInt32` | DISCONNECT | DISCONNECT_ID | 
 | `UInt32` | PING | PING_ID | 
 | `UInt32` | RESPONSE | RESPONSE_ID | 
-
-
-## `CONNECT_STRUCT`
-
-CONNECT_STRUCT
-```csharp
-public struct Exomia.Network.CONNECT_STRUCT
-
-```
-
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte[]` | Checksum | Checksum(16) | 
 
 
 ## `DisconnectReason`
@@ -172,8 +123,8 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Boolean` | Connect(`SocketMode` mode, `String` serverAddress, `Int32` port, `Int32` timeout = 10) | trys to connect the client to a server | 
-| `Boolean` | Connect(`SocketMode` mode, `IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) | trys to connect the client to a server | 
+| `Boolean` | Connect(`String` serverAddress, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server | 
+| `Boolean` | Connect(`IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server | 
 | `void` | Disconnect() | call to disconnect from a server | 
 | `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server | 
 | `SendError` | Send(`UInt32` commandid, `ISerializable` serializable) | send data to the server | 
@@ -192,7 +143,7 @@ Methods
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
-| `Task<Response<PING_STRUCT>>` | SendRPing() | send a ping command to the server | 
+| `Task<Response<PingPacket>>` | SendRPing() | send a ping command to the server | 
 
 
 ## `Packet`
@@ -209,21 +160,6 @@ Fields
 | `Byte[]` | Buffer |  | 
 | `Int32` | Length |  | 
 | `Int32` | Offset |  | 
-
-
-## `PING_STRUCT`
-
-PING_STRUCT
-```csharp
-public struct Exomia.Network.PING_STRUCT
-
-```
-
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int64` | TimeStamp | TimeStamp | 
 
 
 ## `Response<TResult>`
@@ -325,22 +261,5 @@ Events
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `ClientInfoHandler<ServerClientBase<T>, T>` | ClientInfoChanged | called than the client info is changed | 
-
-
-## `SocketMode`
-
-SocketMode
-```csharp
-public enum Exomia.Network.SocketMode
-    : Enum, IComparable, IFormattable, IConvertible
-
-```
-
-Enum
-
-| Value | Name | Summary | 
-| --- | --- | --- | 
-| `Tcp` | Tcp | TCP | 
-| `Udp` | Udp | UDP | 
 
 

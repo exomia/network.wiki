@@ -1,8 +1,8 @@
-## `ClassExt`
+## `ClassExtensions`
 
 ClassExt class
 ```csharp
-public static class Exomia.Network.Extensions.Class.ClassExt
+public static class Exomia.Network.Extensions.Class.ClassExtensions
 
 ```
 
