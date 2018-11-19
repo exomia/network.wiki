@@ -38,7 +38,6 @@ Methods
 | `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
 | `SendError` | Send(`UInt32` commandid, `ISerializable` serializable) |  | 
 | `SendError` | Send(`UInt32` commandid, `T&` data) |  | 
-| `SendError` | SendClientInfo(`Int64` clientID, `String` clientName) |  | 
 | `SendError` | SendPing() |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacket<TResult>` deserialize) |  | 
@@ -129,7 +128,6 @@ Methods
 | `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server | 
 | `SendError` | Send(`UInt32` commandid, `ISerializable` serializable) | send data to the server | 
 | `SendError` | Send(`UInt32` commandid, `T&` data) | send data to the server | 
-| `SendError` | SendClientInfo(`Int64` clientID, `String` clientName) | send a client info command to the server | 
 | `SendError` | SendPing() | send a ping command to the server | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacket<TResult>` deserialize) |  | 
@@ -250,16 +248,8 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Object` | ClientInfo | ClientInfo | 
 | `EndPoint` | EndPoint | EndPoint | 
 | `IPAddress` | IPAddress | IPAddress | 
 | `DateTime` | LastReceivedPacketTimeStamp | LastReceivedPacketTimeStamp | 
-
-
-Events
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `ClientInfoHandler<ServerClientBase<T>, T>` | ClientInfoChanged | called than the client info is changed | 
 
 

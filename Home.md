@@ -15,7 +15,6 @@
 
 ## [Exomia.Network.DefaultPackets](Exomia.Network.DefaultPackets)
 
-- [`ClientinfoPacket`](Exomia.Network.DefaultPackets#clientinfopacket)
 - [`ConnectPacket`](Exomia.Network.DefaultPackets#connectpacket)
 - [`PingPacket`](Exomia.Network.DefaultPackets#pingpacket)
 

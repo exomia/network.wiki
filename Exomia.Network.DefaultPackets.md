@@ -1,19 +1,3 @@
-## `ClientinfoPacket`
-
-ClientinfoPacket
-```csharp
-public struct Exomia.Network.DefaultPackets.ClientinfoPacket
-
-```
-
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int64` | ClientID | ClientID | 
-| `<ClientName>e__FixedBuffer` | ClientName | ClientName (64) | 
-
-
 ## `ConnectPacket`
 
 ConnectPacket
