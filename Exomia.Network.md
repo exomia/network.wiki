@@ -27,7 +27,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | AddCommand(`UInt32` commandid, `DeserializePacket<Object>` deserialize) | add a command | 
+| `void` | AddCommand(`UInt32` commandid, `DeserializePacketHandler<Object>` deserialize) | add a command | 
 | `void` | AddDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | add a data received callback | 
 | `Boolean` | Connect(`IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) |  | 
 | `Boolean` | Connect(`String` serverAddress, `Int32` port, `Int32` timeout = 10) |  | 
@@ -40,17 +40,17 @@ Methods
 | `SendError` | Send(`UInt32` commandid, `T&` data) |  | 
 | `SendError` | SendPing() |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacket<TResult>` deserialize) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `TimeSpan` timeout) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacket<TResult>` deserialize) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `TimeSpan` timeout) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) |  | 
 | `Task<Response<PingPacket>>` | SendRPing() |  | 
 
 
@@ -66,11 +66,26 @@ Static Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `UInt32` | CLIENTINFO | CLIENTINFO_ID | 
 | `UInt32` | CONNECT | CONNECT_ID | 
 | `UInt32` | DISCONNECT | DISCONNECT_ID | 
 | `UInt32` | PING | PING_ID | 
-| `UInt32` | RESPONSE | RESPONSE_ID | 
+
+
+## `CompressionMode`
+
+CompressionMode  MASK 0b00111000
+```csharp
+public enum Exomia.Network.CompressionMode
+    : Enum, IComparable, IFormattable, IConvertible
+
+```
+
+Enum
+
+| Value | Name | Summary | 
+| --- | --- | --- | 
+| `None` | None | None | 
+| `Lz4` | Lz4 | LZ4 | 
 
 
 ## `DisconnectReason`
@@ -94,7 +109,7 @@ Enum
 
 ## `EncryptionMode`
 
-CryptographyMode
+EncryptionMode  MASK 0b00000111
 ```csharp
 public enum Exomia.Network.EncryptionMode
     : Enum, IComparable, IFormattable, IConvertible
@@ -130,22 +145,23 @@ Methods
 | `SendError` | Send(`UInt32` commandid, `T&` data) | send data to the server | 
 | `SendError` | SendPing() | send a ping command to the server | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacket<TResult>` deserialize) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `TimeSpan` timeout) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacket<TResult>` deserialize) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `TimeSpan` timeout) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize) |  | 
 | `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) |  | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacket<TResult>` deserialize, `TimeSpan` timeout) |  | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) |  | 
 | `Task<Response<PingPacket>>` | SendRPing() | send a ping command to the server | 
 
 
 ## `Packet`
 
+Packet readonly struct
 ```csharp
 public struct Exomia.Network.Packet
 
@@ -155,9 +171,9 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Byte[]` | Buffer |  | 
-| `Int32` | Length |  | 
-| `Int32` | Offset |  | 
+| `Byte[]` | Buffer | Buffer | 
+| `Int32` | Length | Length | 
+| `Int32` | Offset | Offset | 
 
 
 ## `Response<TResult>`
@@ -222,7 +238,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | AddCommand(`UInt32` commandid, `DeserializePacket<Object>` deserialize) | add a command | 
+| `void` | AddCommand(`UInt32` commandid, `DeserializePacketHandler<Object>` deserialize) | add a command | 
 | `void` | AddDataReceivedCallback(`UInt32` commandid, `ClientDataReceivedHandler<T, TServerClient>` callback) | add a data received callback | 
 | `void` | Dispose() |  | 
 | `Boolean` | RemoveCommand(`UInt32` commandid) | remove a command | 

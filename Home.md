@@ -4,6 +4,7 @@
 
 - [`ClientBase`](Exomia.Network#clientbase)
 - [`CommandID`](Exomia.Network#commandid)
+- [`CompressionMode`](Exomia.Network#compressionmode)
 - [`DisconnectReason`](Exomia.Network#disconnectreason)
 - [`EncryptionMode`](Exomia.Network#encryptionmode)
 - [`IClient`](Exomia.Network#iclient)
