@@ -12,7 +12,7 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
-| `void` | OnDispose(`Boolean` disposing) | inheritdoc | 
+| `void` | OnDispose(`Boolean` disposing) | OnDispose. | 
 | `void` | ReceiveAsync() | Receive asynchronous. | 
 | `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
 
@@ -31,7 +31,7 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
-| `void` | OnDispose(`Boolean` disposing) | inheritdoc | 
+| `void` | OnDispose(`Boolean` disposing) | OnDispose. | 
 | `void` | ReceiveAsync() | Receive asynchronous. | 
 | `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
 
@@ -57,9 +57,9 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `void` | ListenAsync() | Listen asynchronous. | 
-| `void` | OnAfterClientDisconnect(`Socket` arg0) | inheritdoc | 
+| `void` | OnAfterClientDisconnect(`Socket` arg0) |  | 
 | `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
-| `SendError` | SendTo(`Socket` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | inheritdoc | 
+| `SendError` | SendTo(`Socket` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 
 ## `TcpServerEapBase<TServerClient>`
@@ -82,9 +82,9 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | ListenAsync() | inheritdoc | 
-| `void` | OnAfterClientDisconnect(`Socket` arg0) | inheritdoc | 
+| `void` | ListenAsync() |  | 
+| `void` | OnAfterClientDisconnect(`Socket` arg0) |  | 
 | `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
-| `SendError` | SendTo(`Socket` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | inheritdoc | 
+| `SendError` | SendTo(`Socket` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 

@@ -38,34 +38,34 @@ Methods
 | `void` | AddCommand(`UInt32` commandid, `DeserializePacketHandler<Object>` deserialize) | add a command. | 
 | `void` | AddDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | add a data received callback. | 
 | `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
-| `Boolean` | Connect(`IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) | inheritdoc | 
-| `Boolean` | Connect(`String` serverAddress, `Int32` port, `Int32` timeout = 10) | inheritdoc | 
+| `Boolean` | Connect(`IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server. | 
+| `Boolean` | Connect(`String` serverAddress, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server. | 
 | `void` | DeserializeData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | Deserialize data. | 
-| `void` | Disconnect() | inheritdoc | 
-| `void` | Disconnect(`DisconnectReason` reason) | inheritdoc | 
-| `void` | Dispose() | inheritdoc | 
+| `void` | Disconnect() | call to disconnect from a server. | 
+| `void` | Disconnect(`DisconnectReason` reason) | call to disconnect from a server. | 
+| `void` | Dispose() |  | 
 | `void` | Finalize() | ClientBase destructor. | 
 | `void` | OnDispose(`Boolean` disposing) | OnDispose. | 
 | `void` | ReceiveAsync() | Receive asynchronous. | 
 | `void` | RemoveCommand(`UInt32` commandid) | remove a command. | 
 | `void` | RemoveDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | remove a data received callback. | 
-| `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | inheritdoc | 
-| `SendError` | Send(`UInt32` commandid, `ISerializable` serializable) | inheritdoc | 
-| `SendError` | Send(`UInt32` commandid, `T&` data) | inheritdoc | 
-| `SendError` | SendPing() | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `TimeSpan` timeout) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `TimeSpan` timeout) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) | inheritdoc | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | inheritdoc | 
-| `Task<Response<PingPacket>>` | SendRPing() | inheritdoc | 
+| `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server. | 
+| `SendError` | Send(`UInt32` commandid, `ISerializable` serializable) | send data to the server. | 
+| `SendError` | Send(`UInt32` commandid, `T&` data) | send data to the server. | 
+| `SendError` | SendPing() | send a ping command to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `TimeSpan` timeout) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `TimeSpan` timeout) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) | send data to the server. | 
+| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
+| `Task<Response<PingPacket>>` | SendRPing() | send a ping command to the server. | 
 | `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
 
 
@@ -277,7 +277,7 @@ Methods
 | `void` | AddDataReceivedCallback(`UInt32` commandid, `ClientDataReceivedHandler<T, TServerClient>` callback) | add a data received callback. | 
 | `Boolean` | CreateServerClient(`T` arg0, `TServerClient&` serverClient) | Create a new ServerClient than a client connects. | 
 | `void` | DeserializeData(`T` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | Deserialize data. | 
-| `void` | Dispose() | inheritdoc | 
+| `void` | Dispose() |  | 
 | `void` | Finalize() | ServerBase destructor. | 
 | `void` | InvokeClientDisconnect(`T` arg0, `DisconnectReason` reason) | Executes the client disconnect on a different thread, and waits for the result. | 
 | `void` | ListenAsync() | Listen asynchronous. | 
@@ -288,13 +288,13 @@ Methods
 | `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
 | `Boolean` | RemoveCommand(`UInt32` commandid) | remove a command. | 
 | `void` | RemoveDataReceivedCallback(`UInt32` commandid, `ClientDataReceivedHandler<T, TServerClient>` callback) | remove a data received callback. | 
-| `Boolean` | Run(`Int32` port) | inheritdoc | 
-| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | inheritdoc | 
-| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `ISerializable` serializable, `UInt32` responseid) | inheritdoc | 
-| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `T1&` data, `UInt32` responseid) | inheritdoc | 
-| `void` | SendToAll(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | inheritdoc | 
-| `void` | SendToAll(`UInt32` commandid, `T1&` data) | inheritdoc | 
-| `void` | SendToAll(`UInt32` commandid, `ISerializable` serializable) | inheritdoc | 
+| `Boolean` | Run(`Int32` port) |  | 
+| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
+| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `ISerializable` serializable, `UInt32` responseid) |  | 
+| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `T1&` data, `UInt32` responseid) |  | 
+| `void` | SendToAll(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
+| `void` | SendToAll(`UInt32` commandid, `T1&` data) |  | 
+| `void` | SendToAll(`UInt32` commandid, `ISerializable` serializable) |  | 
 
 
 Static Fields
