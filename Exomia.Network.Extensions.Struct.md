@@ -1,6 +1,6 @@
 ## `FromBytesExtensions`
 
-FromBytesExtensions class
+from bytes extensions.
 ```csharp
 public static class Exomia.Network.Extensions.Struct.FromBytesExtensions
 
@@ -26,7 +26,7 @@ Static Methods
 
 ## `ToBytesExtensions`
 
-ToBytesExtensions class
+to bytes extensions.
 ```csharp
 public static class Exomia.Network.Extensions.Struct.ToBytesExtensions
 

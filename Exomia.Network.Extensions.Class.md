@@ -1,6 +1,6 @@
 ## `ClassExtensions`
 
-ClassExt class
+The class extensions.
 ```csharp
 public static class Exomia.Network.Extensions.Class.ClassExtensions
 

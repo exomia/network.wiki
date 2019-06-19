@@ -1,6 +1,6 @@
 ## `ConnectPacket`
 
-ConnectPacket
+A connect packet.
 ```csharp
 public struct Exomia.Network.DefaultPackets.ConnectPacket
 
@@ -15,7 +15,7 @@ Fields
 
 ## `PingPacket`
 
-PingPacket
+A ping packet.
 ```csharp
 public struct Exomia.Network.DefaultPackets.PingPacket
 
@@ -25,6 +25,6 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Int64` | TimeStamp | TimeStamp | 
+| `Int64` | Timestamp | Timestamp. | 
 
 
