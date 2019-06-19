@@ -49,7 +49,7 @@ Methods
 | --- | --- | --- | 
 | `void` | ListenAsync() | Listen asynchronous. | 
 | `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
-| `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
+| `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | inheritdoc | 
 
 
 ## `UdpServerEapBase<TServerClient>`
@@ -73,8 +73,8 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `void` | ListenAsync() | Listen asynchronous. | 
-| `void` | OnDispose(`Boolean` disposing) |  | 
+| `void` | OnDispose(`Boolean` disposing) | inheritdoc | 
 | `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
-| `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
+| `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | inheritdoc | 
 
 
