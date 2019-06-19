@@ -10,7 +10,7 @@ Static Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | FromBytes(this `Byte[]` arr, `T&` obj) |  | 
-| `T` | FromBytes(this `Byte[]` arr) |  | 
+| `void` | FromBytes(this `Byte[]` arr, `T&` obj) | returns a new deserialized object from a byte array. | 
+| `T` | FromBytes(this `Byte[]` arr) | returns a new deserialized object from a byte array. | 
 
 

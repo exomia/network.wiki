@@ -7,6 +7,15 @@ public class Exomia.Network.UDP.UdpClientApm
 
 ```
 
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
+| `void` | ReceiveAsync() | Receive asynchronous. | 
+| `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
+
+
 ## `UdpClientEap`
 
 A UDP-Client build with the "Event-based Asynchronous Pattern" (EAP)
@@ -15,6 +24,15 @@ public class Exomia.Network.UDP.UdpClientEap
     : ClientBase, IClient, IDisposable
 
 ```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
+| `void` | ReceiveAsync() | Receive asynchronous. | 
+| `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
+
 
 ## `UdpServerApmBase<TServerClient>`
 
@@ -29,6 +47,8 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `void` | ListenAsync() | Listen asynchronous. | 
+| `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
 | `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 
@@ -41,10 +61,20 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 
 ```
 
+Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Int32` | _maxPacketSize | _maxPacketSize. | 
+
+
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `void` | ListenAsync() | Listen asynchronous. | 
+| `void` | OnDispose(`Boolean` disposing) |  | 
+| `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
 | `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
 
 
