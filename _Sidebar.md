@@ -1,29 +1,30 @@
 ##### [Exomia.Network](Exomia.Network)
 
-- [`ClientApm`](Exomia.Network#clientapm)
 - [`ClientBase`](Exomia.Network#clientbase)
-- [`ClientEap`](Exomia.Network#clienteap)
-- [`CLIENTINFO_STRUCT`](Exomia.Network#clientinfo_struct)
 - [`CommandID`](Exomia.Network#commandid)
-- [`CONNECT_STRUCT`](Exomia.Network#connect_struct)
+- [`CompressionMode`](Exomia.Network#compressionmode)
 - [`DisconnectReason`](Exomia.Network#disconnectreason)
 - [`EncryptionMode`](Exomia.Network#encryptionmode)
 - [`IClient`](Exomia.Network#iclient)
 - [`Packet`](Exomia.Network#packet)
-- [`PING_STRUCT`](Exomia.Network#ping_struct)
 - [`Response<TResult>`](Exomia.Network#responsetresult)
 - [`SendError`](Exomia.Network#senderror)
 - [`ServerBase<T, TServerClient>`](Exomia.Network#serverbaset-tserverclient)
 - [`ServerClientBase<T>`](Exomia.Network#serverclientbaset)
-- [`SocketMode`](Exomia.Network#socketmode)
+
+##### [Exomia.Network.DefaultPackets](Exomia.Network.DefaultPackets)
+
+- [`ConnectPacket`](Exomia.Network.DefaultPackets#connectpacket)
+- [`PingPacket`](Exomia.Network.DefaultPackets#pingpacket)
 
 ##### [Exomia.Network.Extensions.Class](Exomia.Network.Extensions.Class)
 
-- [`ClassExt`](Exomia.Network.Extensions.Class#classext)
+- [`ClassExtensions`](Exomia.Network.Extensions.Class#classextensions)
 
 ##### [Exomia.Network.Extensions.Struct](Exomia.Network.Extensions.Struct)
 
-- [`StructExt`](Exomia.Network.Extensions.Struct#structext)
+- [`FromBytesExtensions`](Exomia.Network.Extensions.Struct#frombytesextensions)
+- [`ToBytesExtensions`](Exomia.Network.Extensions.Struct#tobytesextensions)
 
 ##### [Exomia.Network.Serialization](Exomia.Network.Serialization)
 
@@ -31,11 +32,15 @@
 
 ##### [Exomia.Network.TCP](Exomia.Network.TCP)
 
+- [`TcpClientApm`](Exomia.Network.TCP#tcpclientapm)
+- [`TcpClientEap`](Exomia.Network.TCP#tcpclienteap)
 - [`TcpServerApmBase<TServerClient>`](Exomia.Network.TCP#tcpserverapmbasetserverclient)
 - [`TcpServerEapBase<TServerClient>`](Exomia.Network.TCP#tcpservereapbasetserverclient)
 
 ##### [Exomia.Network.UDP](Exomia.Network.UDP)
 
+- [`UdpClientApm`](Exomia.Network.UDP#udpclientapm)
+- [`UdpClientEap`](Exomia.Network.UDP#udpclienteap)
 - [`UdpServerApmBase<TServerClient>`](Exomia.Network.UDP#udpserverapmbasetserverclient)
 - [`UdpServerEapBase<TServerClient>`](Exomia.Network.UDP#udpservereapbasetserverclient)
 
