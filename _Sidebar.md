@@ -1,46 +1,46 @@
 ##### [Exomia.Network](Exomia.Network)
 
-- [`ClientBase`](Exomia.Network#clientbase)
-- [`CommandID`](Exomia.Network#commandid)
-- [`CompressionMode`](Exomia.Network#compressionmode)
-- [`DisconnectReason`](Exomia.Network#disconnectreason)
-- [`EncryptionMode`](Exomia.Network#encryptionmode)
-- [`IClient`](Exomia.Network#iclient)
-- [`Packet`](Exomia.Network#packet)
-- [`Response<TResult>`](Exomia.Network#responsetresult)
-- [`SendError`](Exomia.Network#senderror)
-- [`ServerBase<T, TServerClient>`](Exomia.Network#serverbaset-tserverclient)
-- [`ServerClientBase<T>`](Exomia.Network#serverclientbaset)
+- [<code>ClientBase</code>](Exomia.Network#clientbase)
+- [<code>CommandID</code>](Exomia.Network#commandid)
+- [<code>CompressionMode</code>](Exomia.Network#compressionmode)
+- [<code>DisconnectReason</code>](Exomia.Network#disconnectreason)
+- [<code>EncryptionMode</code>](Exomia.Network#encryptionmode)
+- [<code>IClient</code>](Exomia.Network#iclient)
+- [<code>Packet</code>](Exomia.Network#packet)
+- [<code>Response<TResult></code>](Exomia.Network#responsetresult)
+- [<code>SendError</code>](Exomia.Network#senderror)
+- [<code>ServerBase<T, TServerClient></code>](Exomia.Network#serverbaset-tserverclient)
+- [<code>ServerClientBase<T></code>](Exomia.Network#serverclientbaset)
 
 ##### [Exomia.Network.DefaultPackets](Exomia.Network.DefaultPackets)
 
-- [`ConnectPacket`](Exomia.Network.DefaultPackets#connectpacket)
-- [`PingPacket`](Exomia.Network.DefaultPackets#pingpacket)
+- [<code>ConnectPacket</code>](Exomia.Network.DefaultPackets#connectpacket)
+- [<code>PingPacket</code>](Exomia.Network.DefaultPackets#pingpacket)
 
 ##### [Exomia.Network.Extensions.Class](Exomia.Network.Extensions.Class)
 
-- [`ClassExtensions`](Exomia.Network.Extensions.Class#classextensions)
+- [<code>ClassExtensions</code>](Exomia.Network.Extensions.Class#classextensions)
 
 ##### [Exomia.Network.Extensions.Struct](Exomia.Network.Extensions.Struct)
 
-- [`FromBytesExtensions`](Exomia.Network.Extensions.Struct#frombytesextensions)
-- [`ToBytesExtensions`](Exomia.Network.Extensions.Struct#tobytesextensions)
+- [<code>FromBytesExtensions</code>](Exomia.Network.Extensions.Struct#frombytesextensions)
+- [<code>ToBytesExtensions</code>](Exomia.Network.Extensions.Struct#tobytesextensions)
 
 ##### [Exomia.Network.Serialization](Exomia.Network.Serialization)
 
-- [`ISerializable`](Exomia.Network.Serialization#iserializable)
+- [<code>ISerializable</code>](Exomia.Network.Serialization#iserializable)
 
 ##### [Exomia.Network.TCP](Exomia.Network.TCP)
 
-- [`TcpClientApm`](Exomia.Network.TCP#tcpclientapm)
-- [`TcpClientEap`](Exomia.Network.TCP#tcpclienteap)
-- [`TcpServerApmBase<TServerClient>`](Exomia.Network.TCP#tcpserverapmbasetserverclient)
-- [`TcpServerEapBase<TServerClient>`](Exomia.Network.TCP#tcpservereapbasetserverclient)
+- [<code>TcpClientApm</code>](Exomia.Network.TCP#tcpclientapm)
+- [<code>TcpClientEap</code>](Exomia.Network.TCP#tcpclienteap)
+- [<code>TcpServerApmBase<TServerClient></code>](Exomia.Network.TCP#tcpserverapmbasetserverclient)
+- [<code>TcpServerEapBase<TServerClient></code>](Exomia.Network.TCP#tcpservereapbasetserverclient)
 
 ##### [Exomia.Network.UDP](Exomia.Network.UDP)
 
-- [`UdpClientApm`](Exomia.Network.UDP#udpclientapm)
-- [`UdpClientEap`](Exomia.Network.UDP#udpclienteap)
-- [`UdpServerApmBase<TServerClient>`](Exomia.Network.UDP#udpserverapmbasetserverclient)
-- [`UdpServerEapBase<TServerClient>`](Exomia.Network.UDP#udpservereapbasetserverclient)
+- [<code>UdpClientApm</code>](Exomia.Network.UDP#udpclientapm)
+- [<code>UdpClientEap</code>](Exomia.Network.UDP#udpclienteap)
+- [<code>UdpServerApmBase<TServerClient></code>](Exomia.Network.UDP#udpserverapmbasetserverclient)
+- [<code>UdpServerEapBase<TServerClient></code>](Exomia.Network.UDP#udpservereapbasetserverclient)
 

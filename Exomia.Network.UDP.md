@@ -1,4 +1,4 @@
-## `UdpClientApm`
+# <code>UdpClientApm</code>
 
 A UDP-Client build with the "Asynchronous Programming Model" (APM)
 ```csharp
@@ -7,23 +7,19 @@ public class Exomia.Network.UDP.UdpClientApm
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | UdpClientApm(`UInt16` maxPacketSize = 65522) | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt16</code> maxPacketSize = 65522)<br />
 
+___
+## Methods
 
-Methods
+<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - The commandid.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
+<details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
-| `void` | ReceiveAsync() | Receive asynchronous. | 
-| `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
-
-
-## `UdpClientEap`
+___
+# <code>UdpClientEap</code>
 
 A UDP-Client build with the "Event-based Asynchronous Pattern" (EAP)
 ```csharp
@@ -32,23 +28,19 @@ public class Exomia.Network.UDP.UdpClientEap
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | UdpClientEap(`Int32` maxPacketSize = 65522) | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>Int32</code> maxPacketSize = 65522)<br />
 
+___
+## Methods
 
-Methods
+<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - The commandid.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
+<details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
-| `void` | ReceiveAsync() | Receive asynchronous. | 
-| `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
-
-
-## `UdpServerApmBase<TServerClient>`
+___
+# <code>UdpServerApmBase<TServerClient></code>
 
 A UDP-Server build with the "Asynchronous Programming Model" (APM)
 ```csharp
@@ -57,23 +49,19 @@ public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | UdpServerApmBase`1(`UInt32` maxClients, `Int32` maxPacketSize = 65522) |  | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
 
+___
+## Methods
 
-Methods
+<details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
+<details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | ListenAsync() | Listen asynchronous. | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
-| `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
-
-
-## `UdpServerEapBase<TServerClient>`
+___
+# <code>UdpServerEapBase<TServerClient></code>
 
 A UDP-Server build with the "Event-based Asynchronous Pattern" (EAP)
 ```csharp
@@ -82,27 +70,21 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | UdpServerEapBase`1(`UInt32` maxClients, `Int32` maxPacketSize = 65522) |  | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
 
+___
+## Fields
 
-Fields
+<details><summary><code>Int32</code> _maxPacketSize</summary><h3>Summary:</h3><p>_maxPacketSize.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | _maxPacketSize | _maxPacketSize. | 
+___
+## Methods
 
+<details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnDispose(<code>Boolean</code> disposing)<br />
+<details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | ListenAsync() | Listen asynchronous. | 
-| `void` | OnDispose(`Boolean` disposing) |  | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
-| `SendError` | SendTo(`EndPoint` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
-
-
+___

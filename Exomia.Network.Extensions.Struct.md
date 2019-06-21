@@ -1,4 +1,4 @@
-## `FromBytesExtensions`
+# <code>FromBytesExtensions</code>
 
 from bytes extensions.
 ```csharp
@@ -6,25 +6,23 @@ public static class Exomia.Network.Extensions.Struct.FromBytesExtensions
 
 ```
 
-Static Methods
+## Static Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | FromBytes(this `Byte[]` arr, `T&` obj) | converts a byte array into a struct. | 
-| `void` | FromBytes(this `Byte[]` arr, `Int32` offset, `T&` obj) | converts a byte array into a struct. | 
-| `T` | FromBytes(this `Byte[]` arr) | converts a byte array into a struct. | 
-| `T` | FromBytes(this `Byte[]` arr, `Int32` offset) | converts a byte array into a struct. | 
-| `void` | FromBytesUnsafe(this `Byte[]` arr, `T&` obj) | converts a byte array into a struct. | 
-| `void` | FromBytesUnsafe(this `Byte[]` arr, `Int32` offset, `T&` obj) | converts a byte array into a struct. | 
-| `T` | FromBytesUnsafe(this `Byte[]` arr) | converts a byte array into a struct. | 
-| `T` | FromBytesUnsafe(this `Byte[]` arr, `Int32` offset) | converts a byte array into a struct. | 
-| `void` | FromBytesUnsafe2(this `Byte[]` arr, `T&` obj) | converts a byte array into a struct. | 
-| `void` | FromBytesUnsafe2(this `Byte[]` arr, `Int32` offset, `T&` obj) | converts a byte array into a struct. | 
-| `T` | FromBytesUnsafe2(this `Byte[]` arr) | converts a byte array into a struct. | 
-| `T` | FromBytesUnsafe2(this `Byte[]` arr, `Int32` offset) | converts a byte array into a struct. | 
+<details><summary><code>void</code> FromBytes(this <code>Byte[]</code> arr, <code>T&</code> obj)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>obj</code> - [out] out struct.</li></ul></p><hr /></details>
+<details><summary><code>void</code> FromBytes(this <code>Byte[]</code> arr, <code>Int32</code> offset, <code>T&</code> obj)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>offset</code> - The offset.</li><li><code>obj</code> - [out] out struct.</li></ul></p><hr /></details>
+<details><summary><code>T</code> FromBytes(this <code>Byte[]</code> arr)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li></ul></p><hr /></details>
+<details><summary><code>T</code> FromBytes(this <code>Byte[]</code> arr, <code>Int32</code> offset)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>offset</code> - The offset.</li></ul></p><hr /></details>
+<details><summary><code>void</code> FromBytesUnsafe(this <code>Byte[]</code> arr, <code>T&</code> obj)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>obj</code> - [out] out struct.</li></ul></p><hr /></details>
+<details><summary><code>void</code> FromBytesUnsafe(this <code>Byte[]</code> arr, <code>Int32</code> offset, <code>T&</code> obj)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>offset</code> - The offset.</li><li><code>obj</code> - [out] out struct.</li></ul></p><hr /></details>
+<details><summary><code>T</code> FromBytesUnsafe(this <code>Byte[]</code> arr)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li></ul></p><hr /></details>
+<details><summary><code>T</code> FromBytesUnsafe(this <code>Byte[]</code> arr, <code>Int32</code> offset)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>offset</code> - The offset.</li></ul></p><hr /></details>
+<details><summary><code>void</code> FromBytesUnsafe2(this <code>Byte[]</code> arr, <code>T&</code> obj)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>obj</code> - [out] out struct.</li></ul></p><hr /></details>
+<details><summary><code>void</code> FromBytesUnsafe2(this <code>Byte[]</code> arr, <code>Int32</code> offset, <code>T&</code> obj)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>offset</code> - The offset.</li><li><code>obj</code> - [out] out struct.</li></ul></p><hr /></details>
+<details><summary><code>T</code> FromBytesUnsafe2(this <code>Byte[]</code> arr)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li></ul></p><hr /></details>
+<details><summary><code>T</code> FromBytesUnsafe2(this <code>Byte[]</code> arr, <code>Int32</code> offset)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>offset</code> - The offset.</li></ul></p><hr /></details>
 
-
-## `ToBytesExtensions`
+___
+# <code>ToBytesExtensions</code>
 
 to bytes extensions.
 ```csharp
@@ -32,18 +30,16 @@ public static class Exomia.Network.Extensions.Struct.ToBytesExtensions
 
 ```
 
-Static Methods
+## Static Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte[]` | ToBytes(this `T` data, `Int32&` length) | converts a struct into a byte array. | 
-| `void` | ToBytes(this `T` data, `Byte[]&` arr, `Int32&` length) | converts a struct into a byte array. | 
-| `void` | ToBytes(this `T` data, `Byte[]&` arr, `Int32` offset, `Int32&` length) | converts a struct into a byte array. | 
-| `Byte[]` | ToBytesUnsafe(this `T` data, `Int32&` length) | converts a struct into a byte array. | 
-| `void` | ToBytesUnsafe(this `T` data, `Byte[]&` arr, `Int32&` length) | converts a struct into a byte array. | 
-| `void` | ToBytesUnsafe(this `T` data, `Byte[]&` arr, `Int32` offset, `Int32&` length) | converts a struct into a byte array. | 
-| `Byte[]` | ToBytesUnsafe2(this `T` data, `Int32&` length) | converts a struct into a byte array. | 
-| `void` | ToBytesUnsafe2(this `T` data, `Byte[]&` arr, `Int32&` length) | converts a struct into a byte array. | 
-| `void` | ToBytesUnsafe2(this `T` data, `Byte[]&` arr, `Int32` offset, `Int32&` length) | converts a struct into a byte array. | 
+<details><summary><code>Byte[]</code> ToBytes(this <code>T</code> data, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ToBytes(this <code>T</code> data, <code>Byte[]&</code> arr, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>arr</code> - [out] out byte array.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ToBytes(this <code>T</code> data, <code>Byte[]&</code> arr, <code>Int32</code> offset, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>arr</code> - [in,out] ref byte array.</li><li><code>offset</code> - offset.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>Byte[]</code> ToBytesUnsafe(this <code>T</code> data, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ToBytesUnsafe(this <code>T</code> data, <code>Byte[]&</code> arr, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>arr</code> - [out] out byte array.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ToBytesUnsafe(this <code>T</code> data, <code>Byte[]&</code> arr, <code>Int32</code> offset, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>arr</code> - [in,out] out byte array.</li><li><code>offset</code> - offset.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>Byte[]</code> ToBytesUnsafe2(this <code>T</code> data, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ToBytesUnsafe2(this <code>T</code> data, <code>Byte[]&</code> arr, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>arr</code> - [out] out byte array.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ToBytesUnsafe2(this <code>T</code> data, <code>Byte[]&</code> arr, <code>Int32</code> offset, <code>Int32&</code> length)</summary><h3>Summary:</h3><p>converts a struct into a byte array.</p><h3>Parameter:</h3><p><ul><li><code>data</code> - The data.</li><li><code>arr</code> - [in,out] out byte array.</li><li><code>offset</code> - offset.</li><li><code>length</code> - [out] out the size of T.</li></ul></p><hr /></details>
 
-
+___

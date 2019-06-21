@@ -1,4 +1,4 @@
-## `ClientBase`
+# <code>ClientBase</code>
 
 A TCP/UDP-Client base.
 ```csharp
@@ -7,83 +7,71 @@ public abstract class Exomia.Network.ClientBase
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ClientBase() | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class.</p><hr /></details>
 
+___
+## Fields
 
-Fields
+<details><summary><code>Socket</code> _clientSocket</summary><h3>Summary:</h3><p>The client socket.</p><hr /></details>
+<details><summary><code>Byte</code> _state</summary><h3>Summary:</h3><p>The state.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Socket` | _clientSocket | The client socket. | 
-| `Byte` | _state | The state. | 
+___
+## Properties
 
+<details><summary><code>Int32</code> Port</summary><h3>Summary:</h3><p>Port.</p><hr /></details>
+<details><summary><code>String</code> ServerAddress</summary><h3>Summary:</h3><p>ServerAddress.</p><hr /></details>
 
-Properties
+___
+## Events
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | Port | Port. | 
-| `String` | ServerAddress | ServerAddress. | 
+<details><summary><code>DisconnectedHandler</code> Disconnected</summary><h3>Summary:</h3><p>called than the client is Disconnected.</p><hr /></details>
+<details><summary><code>Action<PingPacket></code> Ping</summary><h3>Summary:</h3><p>called than a ping is received.</p><hr /></details>
 
+___
+## Methods
 
-Events
+<details><summary><code>void</code> AddCommand(<code>UInt32</code> commandid, <code>DeserializePacketHandler<Object></code> deserialize)</summary><h3>Summary:</h3><p>add a command.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandid, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - callback.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> Connect(<code>IPAddress[]</code> ipAddresses, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>ipAddresses</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> Connect(<code>String</code> serverAddress, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>serverAddress</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
+<details><summary><code>void</code> DeserializeData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - The responseid.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Disconnect()</summary><h3>Summary:</h3><p>call to disconnect from a server.</p><hr /></details>
+<details><summary><code>void</code> Disconnect(<code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Disconnects the given reason.</p><h3>Parameter:</h3><p><ul><li><code>reason</code> - The reason to disconnect.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
+<details><summary><code>void</code> RemoveCommand(<code>UInt32</code> commandid)</summary><h3>Summary:</h3><p>remove a command.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li></ul></p><hr /></details>
+<details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandid, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - DataReceivedHandler.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> Send(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> Send(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> Send(<code>UInt32</code> commandid, <code>T&</code> data)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> SendPing()</summary><h3>Summary:</h3><p>send a ping command to the server.</p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>DeserializePacketHandler<TResult></code> deserialize)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>DeserializePacketHandler<TResult></code> deserialize, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li><li><code>deserialize</code> - .</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>DeserializePacketHandler<TResult></code> deserialize)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>DeserializePacketHandler<TResult></code> deserialize, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li><li><code>deserialize</code> - .</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data, <code>DeserializePacketHandler<TResult></code> deserialize)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data, <code>DeserializePacketHandler<TResult></code> deserialize, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li><li><code>deserialize</code> - .</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<PingPacket>></code> SendRPing()</summary><h3>Summary:</h3><p>send a ping command to the server.</p><hr /></details>
+<details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `DisconnectedHandler` | Disconnected | called than the client is Disconnected. | 
-| `Action<PingPacket>` | Ping | called than a ping is received. | 
+___
+## Static Fields
 
+<details><summary><code>Byte</code> RECEIVE_FLAG</summary><h3>Summary:</h3><p>The receive flag.</p><hr /></details>
+<details><summary><code>Byte</code> SEND_FLAG</summary><h3>Summary:</h3><p>The send flag.</p><hr /></details>
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | AddCommand(`UInt32` commandid, `DeserializePacketHandler<Object>` deserialize) | add a command. | 
-| `void` | AddDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | add a data received callback. | 
-| `SendError` | BeginSendData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseID) | Begins send data. | 
-| `Boolean` | Connect(`IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server. | 
-| `Boolean` | Connect(`String` serverAddress, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server. | 
-| `void` | DeserializeData(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | Deserialize data. | 
-| `void` | Disconnect() | call to disconnect from a server. | 
-| `void` | Disconnect(`DisconnectReason` reason) | call to disconnect from a server. | 
-| `void` | Dispose() |  | 
-| `void` | OnDispose(`Boolean` disposing) | OnDispose. | 
-| `void` | ReceiveAsync() | Receive asynchronous. | 
-| `void` | RemoveCommand(`UInt32` commandid) | remove a command. | 
-| `void` | RemoveDataReceivedCallback(`UInt32` commandid, `DataReceivedHandler` callback) | remove a data received callback. | 
-| `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server. | 
-| `SendError` | Send(`UInt32` commandid, `ISerializable` serializable) | send data to the server. | 
-| `SendError` | Send(`UInt32` commandid, `T&` data) | send data to the server. | 
-| `SendError` | SendPing() | send a ping command to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<PingPacket>>` | SendRPing() | send a ping command to the server. | 
-| `Boolean` | TryCreateSocket(`Socket&` socket) | Attempts to create socket. | 
-
-
-Static Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte` | RECEIVE_FLAG | The receive flag. | 
-| `Byte` | SEND_FLAG | The send flag. | 
-
-
-## `CommandID`
+___
+# <code>CommandID</code>
 
 CommandID.
 ```csharp
@@ -91,16 +79,14 @@ public static class Exomia.Network.CommandID
 
 ```
 
-Static Fields
+## Static Fields
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `UInt32` | CONNECT | CONNECT_ID. | 
-| `UInt32` | DISCONNECT | DISCONNECT_ID. | 
-| `UInt32` | PING | PING_ID. | 
+<details><summary><code>UInt32</code> CONNECT</summary><h3>Summary:</h3><p>CONNECT_ID.</p><hr /></details>
+<details><summary><code>UInt32</code> DISCONNECT</summary><h3>Summary:</h3><p>DISCONNECT_ID.</p><hr /></details>
+<details><summary><code>UInt32</code> PING</summary><h3>Summary:</h3><p>PING_ID.</p><hr /></details>
 
-
-## `CompressionMode`
+___
+# <code>CompressionMode</code>
 
 Values that represent CompressionMode.  MASK 0b00111000.
 ```csharp
@@ -109,15 +95,13 @@ public enum Exomia.Network.CompressionMode
 
 ```
 
-Enum
+## Enum
 
-| Value | Name | Summary | 
-| --- | --- | --- | 
-| `0` | None | None | 
-| `32` | Lz4 | LZ4 | 
+<details><summary><code>0</code> None</summary><h3>Summary:</h3><p>None</p><hr /></details>
+<details><summary><code>32</code> Lz4</summary><h3>Summary:</h3><p>LZ4</p><hr /></details>
 
-
-## `DisconnectReason`
+___
+# <code>DisconnectReason</code>
 
 can be used to determine if a client has disconnected properly.
 ```csharp
@@ -126,17 +110,15 @@ public enum Exomia.Network.DisconnectReason
 
 ```
 
-Enum
+## Enum
 
-| Value | Name | Summary | 
-| --- | --- | --- | 
-| `0` | Unspecified | Unspecified/Unknown Reason | 
-| `1` | Graceful | Graceful | 
-| `2` | Aborted | Aborted | 
-| `3` | Error | Error | 
+<details><summary><code>0</code> Unspecified</summary><h3>Summary:</h3><p>Unspecified/Unknown Reason</p><hr /></details>
+<details><summary><code>1</code> Graceful</summary><h3>Summary:</h3><p>Graceful</p><hr /></details>
+<details><summary><code>2</code> Aborted</summary><h3>Summary:</h3><p>Aborted</p><hr /></details>
+<details><summary><code>3</code> Error</summary><h3>Summary:</h3><p>Error</p><hr /></details>
 
-
-## `EncryptionMode`
+___
+# <code>EncryptionMode</code>
 
 Values that represent EncryptionMode.  MASK 0b00000111.
 ```csharp
@@ -145,15 +127,13 @@ public enum Exomia.Network.EncryptionMode
 
 ```
 
-Enum
+## Enum
 
-| Value | Name | Summary | 
-| --- | --- | --- | 
-| `0` | None | None | 
-| `4` | End2End | End2End | 
+<details><summary><code>0</code> None</summary><h3>Summary:</h3><p>None</p><hr /></details>
+<details><summary><code>4</code> End2End</summary><h3>Summary:</h3><p>End2End</p><hr /></details>
 
-
-## `IClient`
+___
+# <code>IClient</code>
 
 IClient interface.
 ```csharp
@@ -162,33 +142,31 @@ public interface Exomia.Network.IClient
 
 ```
 
-Methods
+## Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Boolean` | Connect(`String` serverAddress, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server. | 
-| `Boolean` | Connect(`IPAddress[]` ipAddresses, `Int32` port, `Int32` timeout = 10) | try's to connect the client to a server. | 
-| `void` | Disconnect() | call to disconnect from a server. | 
-| `SendError` | Send(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server. | 
-| `SendError` | Send(`UInt32` commandid, `ISerializable` serializable) | send data to the server. | 
-| `SendError` | Send(`UInt32` commandid, `T&` data) | send data to the server. | 
-| `SendError` | SendPing() | send a ping command to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `ISerializable` serializable, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<TResult>>` | SendR(`UInt32` commandid, `T&` data, `DeserializePacketHandler<TResult>` deserialize, `TimeSpan` timeout) | send data to the server. | 
-| `Task<Response<PingPacket>>` | SendRPing() | send a ping command to the server. | 
+<details><summary><code>Boolean</code> Connect(<code>String</code> serverAddress, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>serverAddress</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> Connect(<code>IPAddress[]</code> ipAddresses, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>ipAddresses</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
+<details><summary><code>void</code> Disconnect()</summary><h3>Summary:</h3><p>call to disconnect from a server.</p><hr /></details>
+<details><summary><code>SendError</code> Send(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> Send(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> Send(<code>UInt32</code> commandid, <code>T&</code> data)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> SendPing()</summary><h3>Summary:</h3><p>send a ping command to the server.</p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>DeserializePacketHandler<TResult></code> deserialize)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>DeserializePacketHandler<TResult></code> deserialize, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li><li><code>deserialize</code> - .</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>DeserializePacketHandler<TResult></code> deserialize)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>DeserializePacketHandler<TResult></code> deserialize, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>serializable</code> - ISerializable.</li><li><code>deserialize</code> - .</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data, <code>DeserializePacketHandler<TResult></code> deserialize)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<TResult>></code> SendR(<code>UInt32</code> commandid, <code>T&</code> data, <code>DeserializePacketHandler<TResult></code> deserialize, <code>TimeSpan</code> timeout)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - struct data.</li><li><code>deserialize</code> - .</li><li><code>timeout</code> - timeout.</li></ul></p><hr /></details>
+<details><summary><code>Task<Response<PingPacket>></code> SendRPing()</summary><h3>Summary:</h3><p>send a ping command to the server.</p><hr /></details>
 
-
-## `Packet`
+___
+# <code>Packet</code>
 
 Packet readonly struct.
 ```csharp
@@ -196,23 +174,19 @@ public struct Exomia.Network.Packet
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | Packet(`Byte[]` buffer, `Int32` offset, `Int32` length) | Initializes a new instance of the [Exomia.Network.Packet](Exomia.Network#packet) struct. | 
+<details><summary><code>.ctor</code> .ctor(<code>Byte[]</code> buffer, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Network.Packet](Exomia.Network#packet) struct.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - .</li><li><code>offset</code> - .</li><li><code>length</code> - .</li></ul></p><hr /></details>
 
+___
+## Fields
 
-Fields
+<details><summary><code>Byte[]</code> Buffer</summary><h3>Summary:</h3><p>Buffer.</p><hr /></details>
+<details><summary><code>Int32</code> Length</summary><h3>Summary:</h3><p>Length.</p><hr /></details>
+<details><summary><code>Int32</code> Offset</summary><h3>Summary:</h3><p>Offset.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Byte[]` | Buffer | Buffer. | 
-| `Int32` | Length | Length. | 
-| `Int32` | Offset | Offset. | 
-
-
-## `Response<TResult>`
+___
+# <code>Response<TResult></code>
 
 A response.
 ```csharp
@@ -220,22 +194,18 @@ public struct Exomia.Network.Response<TResult>
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | Response`1(`TResult&` result, `SendError` sendError) | Initializes a new instance of the &lt;see cref="Response&lt;TResult&gt;"/&gt; struct. | 
+<details><summary><code>.ctor</code> .ctor(<code>TResult&</code> result, <code>SendError</code> sendError)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="Response&lt;TResult&gt;"/&gt; struct.</p><h3>Parameter:</h3><p><ul><li><code>result</code> - Result.</li><li><code>sendError</code> - SendError.</li></ul></p><hr /></details>
 
+___
+## Fields
 
-Fields
+<details><summary><code>TResult</code> Result</summary><h3>Summary:</h3><p>Result.</p><hr /></details>
+<details><summary><code>SendError</code> SendError</summary><h3>Summary:</h3><p>SendError.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `TResult` | Result | Result. | 
-| `SendError` | SendError | SendError. | 
-
-
-## `SendError`
+___
+# <code>SendError</code>
 
 Values that represent SendError.
 ```csharp
@@ -244,18 +214,16 @@ public enum Exomia.Network.SendError
 
 ```
 
-Enum
+## Enum
 
-| Value | Name | Summary | 
-| --- | --- | --- | 
-| `0` | None | No error, all good | 
-| `1` | Socket | A socket exception is occured | 
-| `2` | Disposed | The socket was disposed | 
-| `3` | Invalid | The SEND_FLAG is not set | 
-| `4` | Unknown | Unknown error occured | 
+<details><summary><code>0</code> None</summary><h3>Summary:</h3><p>No error, all good</p><hr /></details>
+<details><summary><code>1</code> Socket</summary><h3>Summary:</h3><p>A socket exception is occured</p><hr /></details>
+<details><summary><code>2</code> Disposed</summary><h3>Summary:</h3><p>The socket was disposed</p><hr /></details>
+<details><summary><code>3</code> Invalid</summary><h3>Summary:</h3><p>The SEND_FLAG is not set</p><hr /></details>
+<details><summary><code>4</code> Unknown</summary><h3>Summary:</h3><p>Unknown error occured</p><hr /></details>
 
-
-## `ServerBase<T, TServerClient>`
+___
+# <code>ServerBase<T, TServerClient></code>
 
 A server base.
 ```csharp
@@ -264,75 +232,63 @@ public abstract class Exomia.Network.ServerBase<T, TServerClient>
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ServerBase`2() | ServerBase constructor. | 
+<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>ServerBase constructor.</p><hr /></details>
 
+___
+## Fields
 
-Fields
+<details><summary><code>Dictionary<T, TServerClient></code> _clients</summary><h3>Summary:</h3><p>Dictionary{T, TServerClient}</p><hr /></details>
+<details><summary><code>Socket</code> _listener</summary><h3>Summary:</h3><p>The listener.</p><hr /></details>
+<details><summary><code>Int32</code> _port</summary><h3>Summary:</h3><p>The port.</p><hr /></details>
+<details><summary><code>Byte</code> _state</summary><h3>Summary:</h3><p>The state.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Dictionary<T, TServerClient>` | _clients | Dictionary{T, TServerClient} | 
-| `Socket` | _listener | The listener. | 
-| `Int32` | _port | The port. | 
-| `Byte` | _state | The state. | 
+___
+## Properties
 
+<details><summary><code>Int32</code> Port</summary><h3>Summary:</h3><p>Port.</p><hr /></details>
 
-Properties
+___
+## Events
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | Port | Port. | 
+<details><summary><code>ClientActionHandler<T></code> ClientConnected</summary><h3>Summary:</h3><p>called than a client is connected.</p><hr /></details>
+<details><summary><code>ClientDisconnectHandler<T></code> ClientDisconnected</summary><h3>Summary:</h3><p>called than a client is disconnected.</p><hr /></details>
 
+___
+## Methods
 
-Events
+<details><summary><code>void</code> AddCommand(<code>UInt32</code> commandid, <code>DeserializePacketHandler<Object></code> deserialize)</summary><h3>Summary:</h3><p>add a command.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
+<details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandid, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> CreateServerClient(<code>T</code> arg0, <code>TServerClient&</code> serverClient)</summary><h3>Summary:</h3><p>Create a new ServerClient than a client connects.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li><li><code>serverClient</code> - [out] out new ServerClient.</li></ul></p><hr /></details>
+<details><summary><code>void</code> DeserializeData(<code>T</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - The responseid.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<details><summary><code>void</code> InvokeClientDisconnect(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
+<details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
+<details><summary><code>void</code> OnAfterClientDisconnect(<code>T</code> arg0)</summary><h3>Summary:</h3><p>called after [Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network.DisconnectReason)](Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network#disconnectreason)).</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnClientConnected(<code>T</code> arg0)</summary><h3>Summary:</h3><p>called than a new client is connected.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnClientDisconnected(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>called then the client is connected.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - Port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> RemoveCommand(<code>UInt32</code> commandid)</summary><h3>Summary:</h3><p>remove a command.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li></ul></p><hr /></details>
+<details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandid, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> Run(<code>Int32</code> port)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>UInt32</code> responseid)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>T1&</code> data, <code>UInt32</code> responseid)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>T1&</code> data)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)<br />
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `ClientActionHandler<T>` | ClientConnected | called than a client is connected. | 
-| `ClientDisconnectHandler<T>` | ClientDisconnected | called than a client is disconnected. | 
+___
+## Static Fields
 
+<details><summary><code>Int32</code> CLOSE_TIMEOUT</summary><h3>Summary:</h3><p>The close timeout.</p><hr /></details>
+<details><summary><code>Byte</code> RECEIVE_FLAG</summary><h3>Summary:</h3><p>The receive flag.</p><hr /></details>
+<details><summary><code>Byte</code> SEND_FLAG</summary><h3>Summary:</h3><p>The send flag.</p><hr /></details>
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | AddCommand(`UInt32` commandid, `DeserializePacketHandler<Object>` deserialize) | add a command. | 
-| `void` | AddDataReceivedCallback(`UInt32` commandid, `ClientDataReceivedHandler<T, TServerClient>` callback) | add a data received callback. | 
-| `Boolean` | CreateServerClient(`T` arg0, `TServerClient&` serverClient) | Create a new ServerClient than a client connects. | 
-| `void` | DeserializeData(`T` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | Deserialize data. | 
-| `void` | Dispose() |  | 
-| `void` | InvokeClientDisconnect(`T` arg0, `DisconnectReason` reason) | Executes the client disconnect on a different thread, and waits for the result. | 
-| `void` | ListenAsync() | Listen asynchronous. | 
-| `void` | OnAfterClientDisconnect(`T` arg0) | called after [Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network.DisconnectReason)](Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network#disconnectreason)). | 
-| `void` | OnClientConnected(`T` arg0) | called than a new client is connected. | 
-| `void` | OnClientDisconnected(`T` arg0, `DisconnectReason` reason) | called then the client is connected. | 
-| `void` | OnDispose(`Boolean` disposing) | OnDispose. | 
-| `Boolean` | OnRun(`Int32` port, `Socket&` listener) | Executes the run action. | 
-| `Boolean` | RemoveCommand(`UInt32` commandid) | remove a command. | 
-| `void` | RemoveDataReceivedCallback(`UInt32` commandid, `ClientDataReceivedHandler<T, TServerClient>` callback) | remove a data received callback. | 
-| `Boolean` | Run(`Int32` port) |  | 
-| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) |  | 
-| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `ISerializable` serializable, `UInt32` responseid) |  | 
-| `SendError` | SendTo(`T` arg0, `UInt32` commandid, `T1&` data, `UInt32` responseid) |  | 
-| `void` | SendToAll(`UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length) |  | 
-| `void` | SendToAll(`UInt32` commandid, `T1&` data) |  | 
-| `void` | SendToAll(`UInt32` commandid, `ISerializable` serializable) |  | 
-
-
-Static Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | CLOSE_TIMEOUT | The close timeout. | 
-| `Byte` | RECEIVE_FLAG | The receive flag. | 
-| `Byte` | SEND_FLAG | The send flag. | 
-
-
-## `ServerClientBase<T>`
+___
+# <code>ServerClientBase<T></code>
 
 ServerClientBase{T} class.
 ```csharp
@@ -340,33 +296,25 @@ public abstract class Exomia.Network.ServerClientBase<T>
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ServerClientBase`1(`T` arg0) | ServerClientBase constructor. | 
+<details><summary><code>.ctor</code> .ctor(<code>T</code> arg0)</summary><h3>Summary:</h3><p>ServerClientBase constructor.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li></ul></p><hr /></details>
 
+___
+## Fields
 
-Fields
+<details><summary><code>T</code> _arg0</summary><h3>Summary:</h3><p>Socket|Endpoint.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `T` | _arg0 | Socket|Endpoint. | 
+___
+## Properties
 
+<details><summary><code>EndPoint</code> EndPoint</summary><h3>Summary:</h3><p>EndPoint.</p><hr /></details>
+<details><summary><code>IPAddress</code> IPAddress</summary><h3>Summary:</h3><p>IPAddress.</p><hr /></details>
+<details><summary><code>DateTime</code> LastReceivedPacketTimeStamp</summary><h3>Summary:</h3><p>LastReceivedPacketTimeStamp.</p><hr /></details>
 
-Properties
+___
+## Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `EndPoint` | EndPoint | EndPoint. | 
-| `IPAddress` | IPAddress | IPAddress. | 
-| `DateTime` | LastReceivedPacketTimeStamp | LastReceivedPacketTimeStamp. | 
+<details><summary><code>void</code> SetLastReceivedPacketTimeStamp()</summary><h3>Summary:</h3><p>Sets last received packet time stamp.</p><hr /></details>
 
-
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | SetLastReceivedPacketTimeStamp() | Sets last received packet time stamp. | 
-
-
+___
