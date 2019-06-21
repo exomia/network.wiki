@@ -9,7 +9,7 @@ public abstract class Exomia.Network.ClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class.</p><hr /></details>
+<details><summary><code>.ctor</code> ClientBase()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#clientbase">Exomia.Network.ClientBase</a> class.</p><hr /></details>
 
 ___
 ## Fields
@@ -176,7 +176,7 @@ public struct Exomia.Network.Packet
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>Byte[]</code> buffer, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Network.Packet](Exomia.Network#packet) struct.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - .</li><li><code>offset</code> - .</li><li><code>length</code> - .</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Packet(<code>Byte[]</code> buffer, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#packet">Exomia.Network.Packet</a> struct.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - .</li><li><code>offset</code> - .</li><li><code>length</code> - .</li></ul></p><hr /></details>
 
 ___
 ## Fields
@@ -196,7 +196,7 @@ public struct Exomia.Network.Response<TResult>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>TResult&</code> result, <code>SendError</code> sendError)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="Response&lt;TResult&gt;"/&gt; struct.</p><h3>Parameter:</h3><p><ul><li><code>result</code> - Result.</li><li><code>sendError</code> - SendError.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Response`1(<code>TResult&</code> result, <code>SendError</code> sendError)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="Response&lt;TResult&gt;"/&gt; struct.</p><h3>Parameter:</h3><p><ul><li><code>result</code> - Result.</li><li><code>sendError</code> - SendError.</li></ul></p><hr /></details>
 
 ___
 ## Fields
@@ -234,7 +234,7 @@ public abstract class Exomia.Network.ServerBase<T, TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>ServerBase constructor.</p><hr /></details>
+<details><summary><code>.ctor</code> ServerBase`2()</summary><h3>Summary:</h3><p>ServerBase constructor.</p><hr /></details>
 
 ___
 ## Fields
@@ -265,7 +265,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
 <details><summary><code>void</code> InvokeClientDisconnect(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
-<details><summary><code>void</code> OnAfterClientDisconnect(<code>T</code> arg0)</summary><h3>Summary:</h3><p>called after [Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network.DisconnectReason)](Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network#disconnectreason)).</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnAfterClientDisconnect(<code>T</code> arg0)</summary><h3>Summary:</h3><p>called after <a href="Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network#disconnectreason)">Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network.DisconnectReason)</a>.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnClientConnected(<code>T</code> arg0)</summary><h3>Summary:</h3><p>called than a new client is connected.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnClientDisconnected(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>called then the client is connected.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
@@ -298,7 +298,7 @@ public abstract class Exomia.Network.ServerClientBase<T>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>T</code> arg0)</summary><h3>Summary:</h3><p>ServerClientBase constructor.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ServerClientBase`1(<code>T</code> arg0)</summary><h3>Summary:</h3><p>ServerClientBase constructor.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li></ul></p><hr /></details>
 
 ___
 ## Fields

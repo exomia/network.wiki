@@ -21,7 +21,7 @@ public struct Exomia.Network.DefaultPackets.PingPacket
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>Int64</code> timestamp)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Network.DefaultPackets.PingPacket](Exomia.Network.DefaultPackets#pingpacket) struct.</p><h3>Parameter:</h3><p><ul><li><code>timestamp</code> - The timestamp.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> PingPacket(<code>Int64</code> timestamp)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.DefaultPackets#pingpacket">Exomia.Network.DefaultPackets.PingPacket</a> struct.</p><h3>Parameter:</h3><p><ul><li><code>timestamp</code> - The timestamp.</li></ul></p><hr /></details>
 
 ___
 ## Fields

@@ -9,7 +9,7 @@ public class Exomia.Network.TCP.TcpClientApm
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt16</code> maxPacketSize = 65520)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpClientApm(<code>UInt16</code> maxPacketSize = 65520)<br />
 
 ___
 ## Methods
@@ -31,7 +31,7 @@ public class Exomia.Network.TCP.TcpClientEap
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt16</code> maxPacketSize = 65520)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpClientEap(<code>UInt16</code> maxPacketSize = 65520)<br />
 
 ___
 ## Methods
@@ -53,7 +53,7 @@ public abstract class Exomia.Network.TCP.TcpServerApmBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>Int32</code> maxPacketSize = 65520)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpServerApmBase`1(<code>Int32</code> maxPacketSize = 65520)<br />
 
 ___
 ## Fields
@@ -80,7 +80,7 @@ public abstract class Exomia.Network.TCP.TcpServerEapBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt32</code> expectedMaxClient = 32, <code>Int32</code> maxPacketSize = 65520)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpServerEapBase`1(<code>UInt32</code> expectedMaxClient = 32, <code>Int32</code> maxPacketSize = 65520)<br />
 
 ___
 ## Fields

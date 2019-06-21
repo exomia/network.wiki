@@ -9,7 +9,7 @@ public class Exomia.Network.UDP.UdpClientApm
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt16</code> maxPacketSize = 65522)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpClientApm(<code>UInt16</code> maxPacketSize = 65522)<br />
 
 ___
 ## Methods
@@ -30,7 +30,7 @@ public class Exomia.Network.UDP.UdpClientEap
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>Int32</code> maxPacketSize = 65522)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpClientEap(<code>Int32</code> maxPacketSize = 65522)<br />
 
 ___
 ## Methods
@@ -51,7 +51,7 @@ public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpServerApmBase`1(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
 
 ___
 ## Methods
@@ -72,7 +72,7 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpServerEapBase`1(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
 
 ___
 ## Fields
