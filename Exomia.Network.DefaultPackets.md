@@ -10,7 +10,7 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `<Checksum>e__FixedBuffer` | Checksum | Checksum(16) | 
+| `<Checksum>e__FixedBuffer` | Checksum | Gets the checksum[16]. | 
 
 
 ## `PingPacket`
@@ -32,6 +32,6 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Int64` | Timestamp | Timestamp. | 
+| `Int64` | Timestamp | The timestamp. | 
 
 
