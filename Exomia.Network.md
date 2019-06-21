@@ -7,6 +7,13 @@ public abstract class Exomia.Network.ClientBase
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ClientBase() | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+
+
 Fields
 
 | Type | Name | Summary | 
@@ -44,7 +51,6 @@ Methods
 | `void` | Disconnect() | call to disconnect from a server. | 
 | `void` | Disconnect(`DisconnectReason` reason) | call to disconnect from a server. | 
 | `void` | Dispose() |  | 
-| `void` | Finalize() | ClientBase destructor. | 
 | `void` | OnDispose(`Boolean` disposing) | OnDispose. | 
 | `void` | ReceiveAsync() | Receive asynchronous. | 
 | `void` | RemoveCommand(`UInt32` commandid) | remove a command. | 
@@ -190,6 +196,13 @@ public struct Exomia.Network.Packet
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | Packet(`Byte[]` buffer, `Int32` offset, `Int32` length) | Initializes a new instance of the [Exomia.Network.Packet](Exomia.Network#packet) struct. | 
+
+
 Fields
 
 | Type | Name | Summary | 
@@ -206,6 +219,13 @@ A response.
 public struct Exomia.Network.Response<TResult>
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | Response`1(`TResult&` result, `SendError` sendError) | Initializes a new instance of the &lt;see cref="Response&lt;TResult&gt;"/&gt; struct. | 
+
 
 Fields
 
@@ -244,6 +264,13 @@ public abstract class Exomia.Network.ServerBase<T, TServerClient>
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ServerBase`2() | ServerBase constructor. | 
+
+
 Fields
 
 | Type | Name | Summary | 
@@ -278,7 +305,6 @@ Methods
 | `Boolean` | CreateServerClient(`T` arg0, `TServerClient&` serverClient) | Create a new ServerClient than a client connects. | 
 | `void` | DeserializeData(`T` arg0, `UInt32` commandid, `Byte[]` data, `Int32` offset, `Int32` length, `UInt32` responseid) | Deserialize data. | 
 | `void` | Dispose() |  | 
-| `void` | Finalize() | ServerBase destructor. | 
 | `void` | InvokeClientDisconnect(`T` arg0, `DisconnectReason` reason) | Executes the client disconnect on a different thread, and waits for the result. | 
 | `void` | ListenAsync() | Listen asynchronous. | 
 | `void` | OnAfterClientDisconnect(`T` arg0) | called after [Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network.DisconnectReason)](Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network#disconnectreason)). | 
@@ -313,6 +339,13 @@ ServerClientBase{T} class.
 public abstract class Exomia.Network.ServerClientBase<T>
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ServerClientBase`1(`T` arg0) | ServerClientBase constructor. | 
+
 
 Fields
 

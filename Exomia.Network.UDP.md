@@ -7,6 +7,13 @@ public class Exomia.Network.UDP.UdpClientApm
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | UdpClientApm(`UInt16` maxPacketSize = 65522) | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+
+
 Methods
 
 | Type | Name | Summary | 
@@ -24,6 +31,13 @@ public class Exomia.Network.UDP.UdpClientEap
     : ClientBase, IClient, IDisposable
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | UdpClientEap(`Int32` maxPacketSize = 65522) | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+
 
 Methods
 
@@ -43,6 +57,13 @@ public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | UdpServerApmBase`1(`UInt32` maxClients, `Int32` maxPacketSize = 65522) |  | 
+
+
 Methods
 
 | Type | Name | Summary | 
@@ -60,6 +81,13 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
     : ServerBase<EndPoint, TServerClient>, IServer<EndPoint>, IDisposable
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | UdpServerEapBase`1(`UInt32` maxClients, `Int32` maxPacketSize = 65522) |  | 
+
 
 Fields
 

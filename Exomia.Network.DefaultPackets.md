@@ -21,6 +21,13 @@ public struct Exomia.Network.DefaultPackets.PingPacket
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | PingPacket(`Int64` timestamp) | Initializes a new instance of the [Exomia.Network.DefaultPackets.PingPacket](Exomia.Network.DefaultPackets#pingpacket) struct. | 
+
+
 Fields
 
 | Type | Name | Summary | 

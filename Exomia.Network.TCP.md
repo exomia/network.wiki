@@ -7,6 +7,13 @@ public class Exomia.Network.TCP.TcpClientApm
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | TcpClientApm(`UInt16` maxPacketSize = 65520) | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+
+
 Methods
 
 | Type | Name | Summary | 
@@ -26,6 +33,13 @@ public class Exomia.Network.TCP.TcpClientEap
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | TcpClientEap(`UInt16` maxPacketSize = 65520) | Initializes a new instance of the [Exomia.Network.ClientBase](Exomia.Network#clientbase) class. | 
+
+
 Methods
 
 | Type | Name | Summary | 
@@ -44,6 +58,13 @@ public abstract class Exomia.Network.TCP.TcpServerApmBase<TServerClient>
     : ServerBase<Socket, TServerClient>, IServer<Socket>, IDisposable
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | TcpServerApmBase`1(`Int32` maxPacketSize = 65520) |  | 
+
 
 Fields
 
@@ -70,6 +91,13 @@ public abstract class Exomia.Network.TCP.TcpServerEapBase<TServerClient>
     : ServerBase<Socket, TServerClient>, IServer<Socket>, IDisposable
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | TcpServerEapBase`1(`UInt32` expectedMaxClient = 32, `Int32` maxPacketSize = 65520) |  | 
+
 
 Fields
 
