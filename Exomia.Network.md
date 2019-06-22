@@ -40,7 +40,7 @@ ___
 <details><summary><code>void</code> DeserializeData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - The responseid.</li></ul></p><hr /></details>
 <details><summary><code>void</code> Disconnect()</summary><h3>Summary:</h3><p>call to disconnect from a server.</p><hr /></details>
 <details><summary><code>void</code> Disconnect(<code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Disconnects the given reason.</p><h3>Parameter:</h3><p><ul><li><code>reason</code> - The reason to disconnect.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
 <details><summary><code>void</code> RemoveCommand(<code>UInt32</code> commandid)</summary><h3>Summary:</h3><p>remove a command.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li></ul></p><hr /></details>
@@ -262,7 +262,7 @@ ___
 <details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandid, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> CreateServerClient(<code>T</code> arg0, <code>TServerClient&</code> serverClient)</summary><h3>Summary:</h3><p>Create a new ServerClient than a client connects.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li><li><code>serverClient</code> - [out] out new ServerClient.</li></ul></p><hr /></details>
 <details><summary><code>void</code> DeserializeData(<code>T</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - The responseid.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> InvokeClientDisconnect(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
 <details><summary><code>void</code> OnAfterClientDisconnect(<code>T</code> arg0)</summary><h3>Summary:</h3><p>called after <a href="Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network#disconnectreason)">Exomia.Network.ServerBase`2.InvokeClientDisconnect(`0,Exomia.Network.DisconnectReason)</a>.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li></ul></p><hr /></details>
@@ -272,13 +272,13 @@ ___
 <details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - Port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> RemoveCommand(<code>UInt32</code> commandid)</summary><h3>Summary:</h3><p>remove a command.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li></ul></p><hr /></details>
 <details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandid, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> Run(<code>Int32</code> port)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>UInt32</code> responseid)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>T1&</code> data, <code>UInt32</code> responseid)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>T1&</code> data)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> Run(<code>Int32</code> port)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>UInt32</code> responseid)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>T1&</code> data, <code>UInt32</code> responseid)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>T1&</code> data)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)<br /></dl>
 
 ___
 ## Static Fields

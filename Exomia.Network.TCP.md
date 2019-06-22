@@ -9,7 +9,7 @@ public class Exomia.Network.TCP.TcpClientApm
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpClientApm(<code>UInt16</code> maxPacketSize = 65520)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpClientApm(<code>UInt16</code> maxPacketSize = 65520)<br /></dl>
 
 ___
 ## Methods
@@ -31,7 +31,7 @@ public class Exomia.Network.TCP.TcpClientEap
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpClientEap(<code>UInt16</code> maxPacketSize = 65520)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpClientEap(<code>UInt16</code> maxPacketSize = 65520)<br /></dl>
 
 ___
 ## Methods
@@ -53,7 +53,7 @@ public abstract class Exomia.Network.TCP.TcpServerApmBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpServerApmBase`1(<code>Int32</code> maxPacketSize = 65520)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpServerApmBase`1(<code>Int32</code> maxPacketSize = 65520)<br /></dl>
 
 ___
 ## Fields
@@ -64,9 +64,9 @@ ___
 ## Methods
 
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnAfterClientDisconnect(<code>Socket</code> arg0)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnAfterClientDisconnect(<code>Socket</code> arg0)<br /></dl>
 <details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>Socket</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>Socket</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br /></dl>
 
 ___
 # <code>TcpServerEapBase<TServerClient></code>
@@ -80,7 +80,7 @@ public abstract class Exomia.Network.TCP.TcpServerEapBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpServerEapBase`1(<code>UInt32</code> expectedMaxClient = 32, <code>Int32</code> maxPacketSize = 65520)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpServerEapBase`1(<code>UInt32</code> expectedMaxClient = 32, <code>Int32</code> maxPacketSize = 65520)<br /></dl>
 
 ___
 ## Fields
@@ -90,9 +90,9 @@ ___
 ___
 ## Methods
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> ListenAsync()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnAfterClientDisconnect(<code>Socket</code> arg0)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> ListenAsync()<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnAfterClientDisconnect(<code>Socket</code> arg0)<br /></dl>
 <details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>Socket</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>Socket</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br /></dl>
 
 ___

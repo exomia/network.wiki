@@ -9,7 +9,7 @@ public class Exomia.Network.UDP.UdpClientApm
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpClientApm(<code>UInt16</code> maxPacketSize = 65522)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpClientApm(<code>UInt16</code> maxPacketSize = 65522)<br /></dl>
 
 ___
 ## Methods
@@ -30,7 +30,7 @@ public class Exomia.Network.UDP.UdpClientEap
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpClientEap(<code>Int32</code> maxPacketSize = 65522)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpClientEap(<code>Int32</code> maxPacketSize = 65522)<br /></dl>
 
 ___
 ## Methods
@@ -51,14 +51,14 @@ public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpServerApmBase`1(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpServerApmBase`1(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br /></dl>
 
 ___
 ## Methods
 
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
 <details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br /></dl>
 
 ___
 # <code>UdpServerEapBase<TServerClient></code>
@@ -72,7 +72,7 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpServerEapBase`1(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpServerEapBase`1(<code>UInt32</code> maxClients, <code>Int32</code> maxPacketSize = 65522)<br /></dl>
 
 ___
 ## Fields
@@ -83,8 +83,8 @@ ___
 ## Methods
 
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnDispose(<code>Boolean</code> disposing)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnDispose(<code>Boolean</code> disposing)<br /></dl>
 <details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br /></dl>
 
 ___
