@@ -14,7 +14,7 @@ public class Exomia.Network.UDP.UdpClientApm
 ___
 ## Methods
 
-<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - The commandid.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - Identifier for the response.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
 <details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
 
@@ -35,7 +35,7 @@ public class Exomia.Network.UDP.UdpClientEap
 ___
 ## Methods
 
-<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - The commandid.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - Identifier for the response.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
 <details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
 
@@ -45,7 +45,7 @@ ___
 A UDP-Server build with the "Asynchronous Programming Model" (APM)
 ```csharp
 public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
-    : ServerBase<EndPoint, TServerClient>, IServer<EndPoint>, IDisposable
+    : ServerBase<EndPoint, TServerClient>, IServer<EndPoint, TServerClient>, IDisposable
 
 ```
 
@@ -66,7 +66,7 @@ ___
 A UDP-Server build with the "Event-based Asynchronous Pattern" (EAP)
 ```csharp
 public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
-    : ServerBase<EndPoint, TServerClient>, IServer<EndPoint>, IDisposable
+    : ServerBase<EndPoint, TServerClient>, IServer<EndPoint, TServerClient>, IDisposable
 
 ```
 
@@ -77,7 +77,7 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 ___
 ## Fields
 
-<details><summary><code>Int32</code> _maxPacketSize</summary><h3>Summary:</h3><p>_maxPacketSize.</p><hr /></details>
+<details><summary><code>Int32</code> _maxPacketSize</summary><h3>Summary:</h3><p>Size of the maximum packet.</p><hr /></details>
 
 ___
 ## Methods

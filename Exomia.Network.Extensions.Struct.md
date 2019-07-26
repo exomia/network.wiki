@@ -1,8 +1,8 @@
-# <code>FromBytesExtensions</code>
+# <code>FromBytesExtension</code>
 
 from bytes extensions.
 ```csharp
-public static class Exomia.Network.Extensions.Struct.FromBytesExtensions
+public static class Exomia.Network.Extensions.Struct.FromBytesExtension
 
 ```
 
@@ -22,11 +22,11 @@ public static class Exomia.Network.Extensions.Struct.FromBytesExtensions
 <details><summary><code>T</code> FromBytesUnsafe2(this <code>Byte[]</code> arr, <code>Int32</code> offset)</summary><h3>Summary:</h3><p>converts a byte array into a struct.</p><h3>Parameter:</h3><p><ul><li><code>arr</code> - The byte array.</li><li><code>offset</code> - The offset.</li></ul></p><hr /></details>
 
 ___
-# <code>ToBytesExtensions</code>
+# <code>ToBytesExtension</code>
 
 to bytes extensions.
 ```csharp
-public static class Exomia.Network.Extensions.Struct.ToBytesExtensions
+public static class Exomia.Network.Extensions.Struct.ToBytesExtension
 
 ```
 

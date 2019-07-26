@@ -34,7 +34,7 @@ ___
 
 <details><summary><code>void</code> AddCommand(<code>UInt32</code> commandid, <code>DeserializePacketHandler<Object></code> deserialize)</summary><h3>Summary:</h3><p>add a command.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
 <details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandid, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - callback.</li></ul></p><hr /></details>
-<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - Identifier for the response.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Connect(<code>IPAddress[]</code> ipAddresses, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>ipAddresses</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Connect(<code>String</code> serverAddress, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>serverAddress</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
 <details><summary><code>void</code> DeserializeData(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseid</code> - The responseid.</li></ul></p><hr /></details>
@@ -103,7 +103,7 @@ public enum Exomia.Network.CompressionMode
 ___
 # <code>DisconnectReason</code>
 
-can be used to determine if a client has disconnected properly.
+Values that represent DisconnectReason.
 ```csharp
 public enum Exomia.Network.DisconnectReason
     : Enum, IComparable, IFormattable, IConvertible
@@ -176,14 +176,14 @@ public struct Exomia.Network.Packet
 
 ## Constructors
 
-<details><summary><code>.ctor</code> Packet(<code>Byte[]</code> buffer, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#packet">Exomia.Network.Packet</a> struct.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - .</li><li><code>offset</code> - .</li><li><code>length</code> - .</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Packet(<code>Byte[]</code> buffer, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#packet">Exomia.Network.Packet</a> struct.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - The buffer.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
-<details><summary><code>Byte[]</code> Buffer</summary><h3>Summary:</h3><p>Buffer.</p><hr /></details>
-<details><summary><code>Int32</code> Length</summary><h3>Summary:</h3><p>Length.</p><hr /></details>
-<details><summary><code>Int32</code> Offset</summary><h3>Summary:</h3><p>Offset.</p><hr /></details>
+<details><summary><code>Byte[]</code> Buffer</summary><h3>Summary:</h3><p>The buffer.</p><hr /></details>
+<details><summary><code>Int32</code> Length</summary><h3>Summary:</h3><p>The length.</p><hr /></details>
+<details><summary><code>Int32</code> Offset</summary><h3>Summary:</h3><p>The offset.</p><hr /></details>
 
 ___
 # <code>Response<TResult></code>
@@ -196,13 +196,13 @@ public struct Exomia.Network.Response<TResult>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> Response`1(<code>TResult&</code> result, <code>SendError</code> sendError)</summary><h3>Summary:</h3><p>Initializes a new instance of the &lt;see cref="Response&lt;TResult&gt;"/&gt; struct.</p><h3>Parameter:</h3><p><ul><li><code>result</code> - Result.</li><li><code>sendError</code> - SendError.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Response`1(<code>TResult&</code> result, <code>SendError</code> sendError)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#response`1">Exomia.Network.Response`1</a> struct.</p><h3>Parameter:</h3><p><ul><li><code>result</code> - The result.</li><li><code>sendError</code> - The send error.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
-<details><summary><code>TResult</code> Result</summary><h3>Summary:</h3><p>Result.</p><hr /></details>
-<details><summary><code>SendError</code> SendError</summary><h3>Summary:</h3><p>SendError.</p><hr /></details>
+<details><summary><code>TResult</code> Result</summary><h3>Summary:</h3><p>The result.</p><hr /></details>
+<details><summary><code>SendError</code> SendError</summary><h3>Summary:</h3><p>The send error.</p><hr /></details>
 
 ___
 # <code>SendError</code>
@@ -228,7 +228,7 @@ ___
 A server base.
 ```csharp
 public abstract class Exomia.Network.ServerBase<T, TServerClient>
-    : IServer<T>, IDisposable
+    : IServer<T, TServerClient>, IDisposable
 
 ```
 
@@ -274,8 +274,9 @@ ___
 <details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandid, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandid</code> - command id.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> Run(<code>Int32</code> port)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br /></dl>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>UInt32</code> responseid)<br /></dl>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandid, <code>T1&</code> data, <code>UInt32</code> responseid)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseid)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandid, <code>ISerializable</code> serializable, <code>UInt32</code> responseid)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandid, <code>T1&</code> data, <code>UInt32</code> responseid)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>T1&</code> data)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandid, <code>ISerializable</code> serializable)<br /></dl>
@@ -290,7 +291,7 @@ ___
 ___
 # <code>ServerClientBase<T></code>
 
-ServerClientBase{T} class.
+A server client base.
 ```csharp
 public abstract class Exomia.Network.ServerClientBase<T>
 
@@ -308,6 +309,7 @@ ___
 ___
 ## Properties
 
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>T</code> Arg0<br /></dl>
 <details><summary><code>EndPoint</code> EndPoint</summary><h3>Summary:</h3><p>EndPoint.</p><hr /></details>
 <details><summary><code>IPAddress</code> IPAddress</summary><h3>Summary:</h3><p>IPAddress.</p><hr /></details>
 <details><summary><code>DateTime</code> LastReceivedPacketTimeStamp</summary><h3>Summary:</h3><p>LastReceivedPacketTimeStamp.</p><hr /></details>

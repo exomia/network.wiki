@@ -23,10 +23,14 @@
 
 - [<code>ClassExtensions</code>](Exomia.Network.Extensions.Class#classextensions)
 
+## [Exomia.Network.Extensions.Packet](Exomia.Network.Extensions.Packet)
+
+- [<code>PacketExtension</code>](Exomia.Network.Extensions.Packet#packetextension)
+
 ## [Exomia.Network.Extensions.Struct](Exomia.Network.Extensions.Struct)
 
-- [<code>FromBytesExtensions</code>](Exomia.Network.Extensions.Struct#frombytesextensions)
-- [<code>ToBytesExtensions</code>](Exomia.Network.Extensions.Struct#tobytesextensions)
+- [<code>FromBytesExtension</code>](Exomia.Network.Extensions.Struct#frombytesextension)
+- [<code>ToBytesExtension</code>](Exomia.Network.Extensions.Struct#tobytesextension)
 
 ## [Exomia.Network.Serialization](Exomia.Network.Serialization)
 
