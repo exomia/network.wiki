@@ -3,7 +3,6 @@
 ## [Exomia.Network](Exomia.Network)
 
 - [<code>ClientBase</code>](Exomia.Network#clientbase)
-- [<code>CommandID</code>](Exomia.Network#commandid)
 - [<code>CompressionMode</code>](Exomia.Network#compressionmode)
 - [<code>DisconnectReason</code>](Exomia.Network#disconnectreason)
 - [<code>EncryptionMode</code>](Exomia.Network#encryptionmode)
@@ -41,6 +40,7 @@
 - [<code>TcpClientApm</code>](Exomia.Network.TCP#tcpclientapm)
 - [<code>TcpClientEap</code>](Exomia.Network.TCP#tcpclienteap)
 - [<code>TcpServerApmBase<TServerClient></code>](Exomia.Network.TCP#tcpserverapmbasetserverclient)
+- [<code>TcpServerClientBase</code>](Exomia.Network.TCP#tcpserverclientbase)
 - [<code>TcpServerEapBase<TServerClient></code>](Exomia.Network.TCP#tcpservereapbasetserverclient)
 
 ## [Exomia.Network.UDP](Exomia.Network.UDP)
@@ -48,5 +48,6 @@
 - [<code>UdpClientApm</code>](Exomia.Network.UDP#udpclientapm)
 - [<code>UdpClientEap</code>](Exomia.Network.UDP#udpclienteap)
 - [<code>UdpServerApmBase<TServerClient></code>](Exomia.Network.UDP#udpserverapmbasetserverclient)
+- [<code>UdpServerClientBase</code>](Exomia.Network.UDP#udpserverclientbase)
 - [<code>UdpServerEapBase<TServerClient></code>](Exomia.Network.UDP#udpservereapbasetserverclient)
 
