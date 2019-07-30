@@ -5,6 +5,7 @@
 - [<code>DisconnectReason</code>](Exomia.Network#disconnectreason)
 - [<code>EncryptionMode</code>](Exomia.Network#encryptionmode)
 - [<code>IClient</code>](Exomia.Network#iclient)
+- [<code>IServer<T, TServerClient></code>](Exomia.Network#iservert-tserverclient)
 - [<code>Packet</code>](Exomia.Network#packet)
 - [<code>Response<TResult></code>](Exomia.Network#responsetresult)
 - [<code>SendError</code>](Exomia.Network#senderror)
@@ -36,16 +37,20 @@
 ##### [Exomia.Network.TCP](Exomia.Network.TCP)
 
 - [<code>TcpClientApm</code>](Exomia.Network.TCP#tcpclientapm)
+- [<code>TcpClientBase</code>](Exomia.Network.TCP#tcpclientbase)
 - [<code>TcpClientEap</code>](Exomia.Network.TCP#tcpclienteap)
 - [<code>TcpServerApmBase<TServerClient></code>](Exomia.Network.TCP#tcpserverapmbasetserverclient)
+- [<code>TcpServerBase<TServerClient></code>](Exomia.Network.TCP#tcpserverbasetserverclient)
 - [<code>TcpServerClientBase</code>](Exomia.Network.TCP#tcpserverclientbase)
 - [<code>TcpServerEapBase<TServerClient></code>](Exomia.Network.TCP#tcpservereapbasetserverclient)
 
 ##### [Exomia.Network.UDP](Exomia.Network.UDP)
 
 - [<code>UdpClientApm</code>](Exomia.Network.UDP#udpclientapm)
+- [<code>UdpClientBase</code>](Exomia.Network.UDP#udpclientbase)
 - [<code>UdpClientEap</code>](Exomia.Network.UDP#udpclienteap)
 - [<code>UdpServerApmBase<TServerClient></code>](Exomia.Network.UDP#udpserverapmbasetserverclient)
+- [<code>UdpServerBase<TServerClient></code>](Exomia.Network.UDP#udpserverbasetserverclient)
 - [<code>UdpServerClientBase</code>](Exomia.Network.UDP#udpserverclientbase)
 - [<code>UdpServerEapBase<TServerClient></code>](Exomia.Network.UDP#udpservereapbasetserverclient)
 
