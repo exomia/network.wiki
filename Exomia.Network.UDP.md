@@ -68,7 +68,7 @@ ___
 A UDP-Server build with the "Asynchronous Programming Model" (APM)
 ```csharp
 public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
-    : UdpServerBase<TServerClient>, IServer<EndPoint, TServerClient>, IDisposable
+    : UdpServerBase<TServerClient>, IServer<TServerClient>, IDisposable
 
 ```
 
@@ -88,7 +88,7 @@ ___
 An UDP server base.
 ```csharp
 public abstract class Exomia.Network.UDP.UdpServerBase<TServerClient>
-    : ServerBase<EndPoint, TServerClient>, IServer<EndPoint, TServerClient>, IDisposable
+    : ServerBase<EndPoint, TServerClient>, IServer<TServerClient>, IDisposable
 
 ```
 
@@ -113,13 +113,13 @@ ___
 An UDP server client base.
 ```csharp
 public abstract class Exomia.Network.UDP.UdpServerClientBase
-    : ServerClientBase<EndPoint>
+    : ServerClientBase<EndPoint>, IServerClient
 
 ```
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpServerClientBase(<code>EndPoint</code> endPoint)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpserverclientbase">Exomia.Network.UDP.UdpServerClientBase</a> class.</p><h3>Parameter:</h3><p><ul><li><code>endPoint</code> - The end point.</li></ul></p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> UdpServerClientBase()<br /></dl>
 
 ___
 ## Properties
@@ -132,7 +132,7 @@ ___
 A UDP-Server build with the "Event-based Asynchronous Pattern" (EAP)
 ```csharp
 public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
-    : UdpServerBase<TServerClient>, IServer<EndPoint, TServerClient>, IDisposable
+    : UdpServerBase<TServerClient>, IServer<TServerClient>, IDisposable
 
 ```
 

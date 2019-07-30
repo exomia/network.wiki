@@ -70,7 +70,7 @@ ___
 A TCP-Server build with the "Asynchronous Programming Model" (APM)
 ```csharp
 public abstract class Exomia.Network.TCP.TcpServerApmBase<TServerClient>
-    : TcpServerBase<TServerClient>, IServer<Socket, TServerClient>, IDisposable
+    : TcpServerBase<TServerClient>, IServer<TServerClient>, IDisposable
 
 ```
 
@@ -90,7 +90,7 @@ ___
 A TCP server base.
 ```csharp
 public abstract class Exomia.Network.TCP.TcpServerBase<TServerClient>
-    : ServerBase<Socket, TServerClient>, IServer<Socket, TServerClient>, IDisposable
+    : ServerBase<Socket, TServerClient>, IServer<TServerClient>, IDisposable
 
 ```
 
@@ -116,13 +116,13 @@ ___
 A TCP server client base.
 ```csharp
 public abstract class Exomia.Network.TCP.TcpServerClientBase
-    : ServerClientBase<Socket>
+    : ServerClientBase<Socket>, IServerClient
 
 ```
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpServerClientBase(<code>Socket</code> socket)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.TCP#tcpserverclientbase">Exomia.Network.TCP.TcpServerClientBase</a> class.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - The socket.</li></ul></p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> TcpServerClientBase()<br /></dl>
 
 ___
 ## Properties
@@ -135,7 +135,7 @@ ___
 A TCP-Server build with the "Event-based Asynchronous Pattern" (EAP)
 ```csharp
 public abstract class Exomia.Network.TCP.TcpServerEapBase<TServerClient>
-    : TcpServerBase<TServerClient>, IServer<Socket, TServerClient>, IDisposable
+    : TcpServerBase<TServerClient>, IServer<TServerClient>, IDisposable
 
 ```
 

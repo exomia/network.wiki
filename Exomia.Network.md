@@ -157,24 +157,37 @@ public interface Exomia.Network.IClient
 <details><summary><code>Task<Response<PingPacket>></code> SendRPing()</summary><h3>Summary:</h3><p>send a ping command to the server.</p><hr /></details>
 
 ___
-# <code>IServer<T, TServerClient></code>
+# <code>IServer<TServerClient></code>
 
 Interface for server.
 ```csharp
-public interface Exomia.Network.IServer<T, TServerClient>
+public interface Exomia.Network.IServer<TServerClient>
     : IDisposable
 
 ```
 
 ## Methods
 
-<details><summary><code>Boolean</code> Run(<code>Int32</code> port)</summary><h3>Summary:</h3><p>Runs.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li></ul></p><hr /></details>
 <details><summary><code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Sends data to the client.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
 <details><summary><code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>ISerializable</code> serializable, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Sends data to the client.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li><li><code>commandID</code> - Identifier for the command.</li><li><code>serializable</code> - The serializable.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
 <details><summary><code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>T1&</code> data, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Sends data to the client.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - The data.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
 <details><summary><code>void</code> SendToAll(<code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Sends data to all clients.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li></ul></p><hr /></details>
 <details><summary><code>void</code> SendToAll(<code>UInt32</code> commandID, <code>ISerializable</code> serializable)</summary><h3>Summary:</h3><p>Sends data to all clients.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>serializable</code> - The serializable.</li></ul></p><hr /></details>
 <details><summary><code>void</code> SendToAll(<code>UInt32</code> commandID, <code>T1&</code> data)</summary><h3>Summary:</h3><p>Sends data to all clients.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - The data.</li></ul></p><hr /></details>
+
+___
+# <code>IServerClient</code>
+
+Interface for server client.
+```csharp
+public interface Exomia.Network.IServerClient
+
+```
+
+## Properties
+
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>IPAddress</code> IPAddress<br /></dl>
+<details><summary><code>DateTime</code> LastReceivedPacketTimeStamp</summary><h3>Summary:</h3><p>Gets the Date/Time of the last received packet time stamp.</p><hr /></details>
 
 ___
 # <code>Packet</code>
@@ -245,7 +258,7 @@ ___
 A server base.
 ```csharp
 public abstract class Exomia.Network.ServerBase<T, TServerClient>
-    : IServer<T, TServerClient>, IDisposable
+    : IServer<TServerClient>, IDisposable
 
 ```
 
@@ -276,9 +289,9 @@ ___
 ___
 ## Methods
 
-<details><summary><code>void</code> AddCommand(<code>UInt32</code> commandID, <code>DeserializePacketHandler<Object></code> deserialize)</summary><h3>Summary:</h3><p>add a command.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>deserialize</code> - The deserialize handler.</li></ul></p><hr /></details>
+<details><summary><code>void</code> AddCommand(<code>DeserializePacketHandler<Object></code> deserialize, <code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>add commands deserializers.</p><h3>Parameter:</h3><p><ul><li><code>deserialize</code> - The deserialize handler.</li><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
 <details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
-<details><summary><code>Boolean</code> CreateServerClient(<code>T</code> arg0, <code>TServerClient&</code> serverClient)</summary><h3>Summary:</h3><p>Create a new ServerClient than a client connects.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|EndPoint.</li><li><code>serverClient</code> - [out] out new ServerClient.</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> CreateServerClient(<code>TServerClient&</code> serverClient)</summary><h3>Summary:</h3><p>Create a new ServerClient than a client connects.</p><h3>Parameter:</h3><p><ul><li><code>serverClient</code> - [out] out new ServerClient.</li></ul></p><hr /></details>
 <details><summary><code>void</code> DeserializeData(<code>T</code> arg0, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> InvokeClientDisconnect(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
@@ -289,11 +302,16 @@ ___
 <details><summary><code>void</code> OnClientDisconnected(<code>TServerClient</code> client, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Called then the client is disconnected.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - Port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
-<details><summary><code>Boolean</code> RemoveCommand(<code>UInt32</code> commandID)</summary><h3>Summary:</h3><p>remove a command.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> RemoveCommands(<code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>Removes the commands described by commandIDs.</p><h3>Parameter:</h3><p><ul><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
 <details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> Run(<code>Int32</code> port)<br /></dl>
+<details><summary><code>Boolean</code> Run(<code>Int32</code> port)</summary><h3>Summary:</h3><p>Runs.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - Port.</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>ISerializable</code> serializable, <code>UInt32</code> responseID)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>T1&</code> data, <code>UInt32</code> responseID)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandID, <code>T1&</code> data)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> SendToAll(<code>UInt32</code> commandID, <code>ISerializable</code> serializable)<br /></dl>
 
 ___
 ## Static Fields
@@ -308,12 +326,13 @@ ___
 A server client base.
 ```csharp
 public abstract class Exomia.Network.ServerClientBase<T>
+    : IServerClient
 
 ```
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ServerClientBase`1(<code>T</code> arg0)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverclientbase`1">Exomia.Network.ServerClientBase`1</a>; class.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ServerClientBase`1()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverclientbase`1">Exomia.Network.ServerClientBase`1</a> class.</p><hr /></details>
 
 ___
 ## Fields
@@ -324,7 +343,7 @@ ___
 ## Properties
 
 <details><summary><code>T</code> Arg0</summary><h3>Summary:</h3><p>Gets the argument 0.</p><hr /></details>
-<details><summary><code>IPAddress</code> IPAddress</summary><h3>Summary:</h3><p>Gets the IP address.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>IPAddress</code> IPAddress<br /></dl>
 <details><summary><code>DateTime</code> LastReceivedPacketTimeStamp</summary><h3>Summary:</h3><p>Gets the Date/Time of the last received packet time stamp.</p><hr /></details>
 
 ___
