@@ -186,7 +186,7 @@ public interface Exomia.Network.IServerClient
 
 ## Properties
 
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>IPAddress</code> IPAddress<br /></dl>
+<details><summary><code>IPAddress</code> IPAddress</summary><h3>Summary:</h3><p>Gets the IP address.</p><hr /></details>
 <details><summary><code>DateTime</code> LastReceivedPacketTimeStamp</summary><h3>Summary:</h3><p>Gets the Date/Time of the last received packet time stamp.</p><hr /></details>
 
 ___
@@ -282,15 +282,15 @@ ___
 ___
 ## Events
 
-<details><summary><code>ClientActionHandler<T, TServerClient></code> ClientConnected</summary><h3>Summary:</h3><p>Called than a client is connected.</p><hr /></details>
-<details><summary><code>ClientCommandDataReceivedHandler<T, TServerClient></code> ClientDataReceived</summary><h3>Summary:</h3><p>Occurs when data from a client is received.</p><hr /></details>
-<details><summary><code>ClientDisconnectHandler<T, TServerClient></code> ClientDisconnected</summary><h3>Summary:</h3><p>Called than a client is disconnected.</p><hr /></details>
+<details><summary><code>ClientActionHandler<TServerClient></code> ClientConnected</summary><h3>Summary:</h3><p>Called than a client is connected.</p><hr /></details>
+<details><summary><code>ClientCommandDataReceivedHandler<TServerClient></code> ClientDataReceived</summary><h3>Summary:</h3><p>Occurs when data from a client is received.</p><hr /></details>
+<details><summary><code>ClientDisconnectHandler<TServerClient></code> ClientDisconnected</summary><h3>Summary:</h3><p>Called than a client is disconnected.</p><hr /></details>
 
 ___
 ## Methods
 
 <details><summary><code>void</code> AddCommand(<code>DeserializePacketHandler<Object></code> deserialize, <code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>add commands deserializers.</p><h3>Parameter:</h3><p><ul><li><code>deserialize</code> - The deserialize handler.</li><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
-<details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
+<details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<TServerClient></code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> CreateServerClient(<code>TServerClient&</code> serverClient)</summary><h3>Summary:</h3><p>Create a new ServerClient than a client connects.</p><h3>Parameter:</h3><p><ul><li><code>serverClient</code> - [out] out new ServerClient.</li></ul></p><hr /></details>
 <details><summary><code>void</code> DeserializeData(<code>T</code> arg0, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
@@ -303,7 +303,7 @@ ___
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - Port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> RemoveCommands(<code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>Removes the commands described by commandIDs.</p><h3>Parameter:</h3><p><ul><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
-<details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<T, TServerClient></code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
+<details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<TServerClient></code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Run(<code>Int32</code> port)</summary><h3>Summary:</h3><p>Runs.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - Port.</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)<br /></dl>
@@ -343,7 +343,7 @@ ___
 ## Properties
 
 <details><summary><code>T</code> Arg0</summary><h3>Summary:</h3><p>Gets the argument 0.</p><hr /></details>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>IPAddress</code> IPAddress<br /></dl>
+<details><summary><code>IPAddress</code> IPAddress</summary><h3>Summary:</h3><p>Gets the IP address.</p><hr /></details>
 <details><summary><code>DateTime</code> LastReceivedPacketTimeStamp</summary><h3>Summary:</h3><p>Gets the Date/Time of the last received packet time stamp.</p><hr /></details>
 
 ___

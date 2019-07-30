@@ -127,7 +127,7 @@ public abstract class Exomia.Network.TCP.TcpServerClientBase
 ___
 ## Properties
 
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>IPAddress</code> IPAddress<br /></dl>
+<details><summary><code>IPAddress</code> IPAddress</summary><h3>Summary:</h3><p>Gets the IP address.</p><hr /></details>
 
 ___
 # <code>TcpServerEapBase<TServerClient></code>
