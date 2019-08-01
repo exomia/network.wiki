@@ -9,12 +9,16 @@ public abstract class Exomia.Network.ClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ClientBase()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#clientbase">Exomia.Network.ClientBase</a> class.</p><hr /></details>
+<details><summary><code>.ctor</code> ClientBase(<code>UInt16</code> maxPacketSize)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#clientbase">Exomia.Network.ClientBase</a> class.</p><h3>Parameter:</h3><p><ul><li><code>maxPacketSize</code> - Size of the maximum packet.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
+<details><summary><code>BigDataHandler</code> _bigDataHandler</summary><h3>Summary:</h3><p>The big data handler.</p><hr /></details>
 <details><summary><code>Socket</code> _clientSocket</summary><h3>Summary:</h3><p>The client socket.</p><hr /></details>
+<details><summary><code>CompressionMode</code> _compressionMode</summary><h3>Summary:</h3><p>The compression mode.</p><hr /></details>
+<details><summary><code>EncryptionMode</code> _encryptionMode</summary><h3>Summary:</h3><p>The encryption mode.</p><hr /></details>
+<details><summary><code>UInt16</code> _maxPacketSize</summary><h3>Summary:</h3><p>Size of the maximum packet.</p><hr /></details>
 <details><summary><code>Byte</code> _state</summary><h3>Summary:</h3><p>The state.</p><hr /></details>
 
 ___
@@ -32,9 +36,9 @@ ___
 ___
 ## Methods
 
-<details><summary><code>void</code> AddCommand(<code>UInt32</code> commandID, <code>DeserializePacketHandler<Object></code> deserialize)</summary><h3>Summary:</h3><p>add a command.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - command id.</li><li><code>deserialize</code> - .</li></ul></p><hr /></details>
-<details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - command id.</li><li><code>callback</code> - callback.</li></ul></p><hr /></details>
-<details><summary><code>SendError</code> BeginSendData(<code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>void</code> AddCommand(<code>DeserializePacketHandler<Object></code> deserialize, <code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>add commands deserializers.</p><h3>Parameter:</h3><p><ul><li><code>deserialize</code> - The deserialize handler.</li><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
+<details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - The callback.</li></ul></p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> BeginSendData(<code>Int32</code> packetID, <code>UInt32</code> commandID, <code>UInt32</code> responseID, <code>Byte*</code> src, <code>Int32</code> chunkLength, <code>Int32</code> chunkOffset, <code>Int32</code> length)<br /></dl>
 <details><summary><code>Boolean</code> Connect(<code>IPAddress[]</code> ipAddresses, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>ipAddresses</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Connect(<code>String</code> serverAddress, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>serverAddress</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
 <details><summary><code>void</code> DeserializeData(<code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - The responseID.</li></ul></p><hr /></details>
@@ -43,8 +47,8 @@ ___
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
-<details><summary><code>void</code> RemoveCommand(<code>UInt32</code> commandID)</summary><h3>Summary:</h3><p>remove a command.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - command id.</li></ul></p><hr /></details>
-<details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandID, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - command id.</li><li><code>callback</code> - DataReceivedHandler.</li></ul></p><hr /></details>
+<details><summary><code>Boolean</code> RemoveCommands(<code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>Removes the commands described by commandIDs.</p><h3>Parameter:</h3><p><ul><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
+<details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandID, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - The callback.</li></ul></p><hr /></details>
 <details><summary><code>SendError</code> Send(<code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - data.</li><li><code>offset</code> - offset.</li><li><code>length</code> - length of data.</li></ul></p><hr /></details>
 <details><summary><code>SendError</code> Send(<code>UInt32</code> commandID, <code>ISerializable</code> serializable)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>serializable</code> - ISerializable.</li></ul></p><hr /></details>
 <details><summary><code>SendError</code> Send(<code>UInt32</code> commandID, <code>T&</code> data)</summary><h3>Summary:</h3><p>send data to the server.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - struct data.</li></ul></p><hr /></details>
@@ -264,13 +268,17 @@ public abstract class Exomia.Network.ServerBase<T, TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ServerBase`2()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverbase`2">Exomia.Network.ServerBase`2</a> class.</p><hr /></details>
+<details><summary><code>.ctor</code> ServerBase`2(<code>UInt16</code> maxPacketSize)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverbase`2">Exomia.Network.ServerBase`2</a> class.</p><h3>Parameter:</h3><p><ul><li><code>maxPacketSize</code> - Size of the maximum packet.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
+<details><summary><code>BigDataHandler</code> _bigDataHandler</summary><h3>Summary:</h3><p>The big data handler.</p><hr /></details>
 <details><summary><code>Dictionary<T, TServerClient></code> _clients</summary><h3>Summary:</h3><p>The clients.</p><hr /></details>
+<details><summary><code>CompressionMode</code> _compressionMode</summary><h3>Summary:</h3><p>The compression mode.</p><hr /></details>
+<details><summary><code>EncryptionMode</code> _encryptionMode</summary><h3>Summary:</h3><p>The encryption mode.</p><hr /></details>
 <details><summary><code>Socket</code> _listener</summary><h3>Summary:</h3><p>The listener.</p><hr /></details>
+<details><summary><code>UInt16</code> _maxPacketSize</summary><h3>Summary:</h3><p>Size of the maximum packet.</p><hr /></details>
 <details><summary><code>Int32</code> _port</summary><h3>Summary:</h3><p>The port.</p><hr /></details>
 <details><summary><code>Byte</code> _state</summary><h3>Summary:</h3><p>The state.</p><hr /></details>
 
@@ -305,7 +313,7 @@ ___
 <details><summary><code>Boolean</code> RemoveCommands(<code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>Removes the commands described by commandIDs.</p><h3>Parameter:</h3><p><ul><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
 <details><summary><code>void</code> RemoveDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<TServerClient></code> callback)</summary><h3>Summary:</h3><p>remove a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Run(<code>Int32</code> port)</summary><h3>Summary:</h3><p>Runs.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - Port.</li></ul></p><hr /></details>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>T</code> arg0, <code>Int32</code> packetID, <code>UInt32</code> commandID, <code>UInt32</code> responseID, <code>Byte*</code> src, <code>Int32</code> chunkLength, <code>Int32</code> chunkOffset, <code>Int32</code> length)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>ISerializable</code> serializable, <code>UInt32</code> responseID)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>TServerClient</code> client, <code>UInt32</code> commandID, <code>T1&</code> data, <code>UInt32</code> responseID)<br /></dl>
