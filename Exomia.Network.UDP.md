@@ -9,12 +9,12 @@ public class Exomia.Network.UDP.UdpClientApm
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpClientApm(<code>UInt16</code> maxPacketSize = 65508)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclientapm">Exomia.Network.UDP.UdpClientApm</a> class.</p><h3>Parameter:</h3><p><ul><li><code>maxPacketSize</code> - (Optional) Size of the maximum packet.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpClientApm(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclientapm">Exomia.Network.UDP.UdpClientApm</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> BeginSendData(<code>Int32</code> packetID, <code>UInt32</code> commandID, <code>UInt32</code> responseID, <code>Byte*</code> src, <code>Int32</code> chunkLength, <code>Int32</code> chunkOffset, <code>Int32</code> length)<br /></dl>
+<details><summary><code>SendError</code> BeginSendData(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
 
 ___
@@ -29,7 +29,12 @@ public abstract class Exomia.Network.UDP.UdpClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpClientBase(<code>UInt16</code> maxPacketSize)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclientbase">Exomia.Network.UDP.UdpClientBase</a> class.</p><h3>Parameter:</h3><p><ul><li><code>maxPacketSize</code> - Size of the maximum packet.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpClientBase(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+
+___
+## Properties
+
+<details><summary><code>UInt16</code> MaxPayloadSize</summary><h3>Summary:</h3><p>Gets the maximum size of the payload.</p><hr /></details>
 
 ___
 ## Methods
@@ -48,12 +53,12 @@ public class Exomia.Network.UDP.UdpClientEap
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpClientEap(<code>UInt16</code> maxPacketSize = 65508)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclienteap">Exomia.Network.UDP.UdpClientEap</a> class.</p><h3>Parameter:</h3><p><ul><li><code>maxPacketSize</code> - (Optional) Size of the maximum packet.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpClientEap(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclienteap">Exomia.Network.UDP.UdpClientEap</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> BeginSendData(<code>Int32</code> packetID, <code>UInt32</code> commandID, <code>UInt32</code> responseID, <code>Byte*</code> src, <code>Int32</code> chunkLength, <code>Int32</code> chunkOffset, <code>Int32</code> length)<br /></dl>
+<details><summary><code>SendError</code> BeginSendData(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
 
 ___
@@ -68,13 +73,13 @@ public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpServerApmBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> maxPacketSize = 65508)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpserverapmbase`1">Exomia.Network.UDP.UdpServerApmBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>maxPacketSize</code> - (Optional) Size of the maximum packet.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpServerApmBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpserverapmbase`1">Exomia.Network.UDP.UdpServerApmBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>Int32</code> packetID, <code>UInt32</code> commandID, <code>UInt32</code> responseID, <code>Byte*</code> src, <code>Int32</code> chunkLength, <code>Int32</code> chunkOffset, <code>Int32</code> length)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>PacketInfo&</code> packetInfo)<br /></dl>
 
 ___
 # <code>UdpServerBase<TServerClient></code>
@@ -88,7 +93,12 @@ public abstract class Exomia.Network.UDP.UdpServerBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpServerBase`1(<code>UInt16</code> maxPacketSize)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>maxPacketSize</code> - Size of the maximum packet.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpServerBase`1(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+
+___
+## Properties
+
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>UInt16</code> MaxPayloadSize<br /></dl>
 
 ___
 ## Methods
@@ -126,13 +136,13 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpServerEapBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> maxPacketSize = 65508)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>maxPacketSize</code> - (Optional) Size of the maximum packet.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpServerEapBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnDispose(<code>Boolean</code> disposing)<br /></dl>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>Int32</code> packetID, <code>UInt32</code> commandID, <code>UInt32</code> responseID, <code>Byte*</code> src, <code>Int32</code> chunkLength, <code>Int32</code> chunkOffset, <code>Int32</code> length)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>EndPoint</code> arg0, <code>PacketInfo&</code> packetInfo)<br /></dl>
 
 ___
