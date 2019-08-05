@@ -9,7 +9,7 @@ public abstract class Exomia.Network.ClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ClientBase()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#clientbase">Exomia.Network.ClientBase</a> class.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ClientBase(<code>Byte</code> listenerCount = 1)<br /></dl>
 
 ___
 ## Fields
@@ -30,6 +30,7 @@ ___
 ___
 ## Events
 
+<details><summary><code>CommandDataReceivedHandler</code> DataReceived</summary><h3>Summary:</h3><p>Occurs when data from a client is received.</p><hr /></details>
 <details><summary><code>DisconnectedHandler</code> Disconnected</summary><h3>Summary:</h3><p>called than the client is Disconnected.</p><hr /></details>
 <details><summary><code>Action<PingPacket></code> Ping</summary><h3>Summary:</h3><p>called than a ping is received.</p><hr /></details>
 
@@ -41,7 +42,7 @@ ___
 <details><summary><code>SendError</code> BeginSendData(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Connect(<code>IPAddress[]</code> ipAddresses, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>ipAddresses</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Connect(<code>String</code> serverAddress, <code>Int32</code> port, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>serverAddress</code> - .</li><li><code>port</code> - .</li><li><code>timeout</code> - (Optional)</li></ul></p><hr /></details>
-<details><summary><code>void</code> DeserializeData(<code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - command id.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - The responseID.</li></ul></p><hr /></details>
+<details><summary><code>void</code> DeserializeData(<code>DeserializePacketInfo&</code> deserializePacketInfo)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>deserializePacketInfo</code> - Information describing the deserialize packet.</li></ul></p><hr /></details>
 <details><summary><code>void</code> Disconnect()</summary><h3>Summary:</h3><p>call to disconnect from a server.</p><hr /></details>
 <details><summary><code>void</code> Disconnect(<code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Disconnects the given reason.</p><h3>Parameter:</h3><p><ul><li><code>reason</code> - The reason to disconnect.</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
@@ -268,7 +269,7 @@ public abstract class Exomia.Network.ServerBase<T, TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ServerBase`2()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverbase`2">Exomia.Network.ServerBase`2</a> class.</p><hr /></details>
+<details><summary><code>.ctor</code> ServerBase`2(<code>Byte</code> listenerCount = 1)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverbase`2">Exomia.Network.ServerBase`2</a> class.</p><h3>Parameter:</h3><p><ul><li><code>listenerCount</code> - (Optional) The listener count.</li></ul></p><hr /></details>
 
 ___
 ## Fields
@@ -300,7 +301,7 @@ ___
 <details><summary><code>void</code> AddCommand(<code>DeserializePacketHandler<Object></code> deserialize, <code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>add commands deserializers.</p><h3>Parameter:</h3><p><ul><li><code>deserialize</code> - The deserialize handler.</li><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
 <details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<TServerClient></code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> CreateServerClient(<code>TServerClient&</code> serverClient)</summary><h3>Summary:</h3><p>Create a new ServerClient than a client connects.</p><h3>Parameter:</h3><p><ul><li><code>serverClient</code> - [out] out new ServerClient.</li></ul></p><hr /></details>
-<details><summary><code>void</code> DeserializeData(<code>T</code> arg0, <code>UInt32</code> commandID, <code>Byte[]</code> data, <code>Int32</code> offset, <code>Int32</code> length, <code>UInt32</code> responseID)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>commandID</code> - Identifier for the command.</li><li><code>data</code> - The data.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li><li><code>responseID</code> - Identifier for the response.</li></ul></p><hr /></details>
+<details><summary><code>void</code> DeserializeData(<code>T</code> arg0, <code>DeserializePacketInfo&</code> deserializePacketInfo)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>deserializePacketInfo</code> - Information describing the deserialize packet.</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> InvokeClientDisconnect(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> InvokeClientDisconnect(<code>TServerClient</code> client, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>

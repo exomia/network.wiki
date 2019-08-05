@@ -9,7 +9,7 @@ public class Exomia.Network.UDP.UdpClientApm
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpClientApm(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclientapm">Exomia.Network.UDP.UdpClientApm</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpClientApm(<code>UInt16</code> expectedMaxPayloadSize = 65482)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclientapm">Exomia.Network.UDP.UdpClientApm</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -29,7 +29,7 @@ public abstract class Exomia.Network.UDP.UdpClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpClientBase(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpClientBase(<code>UInt16</code> expectedMaxPayloadSize = 65482)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Properties
@@ -53,7 +53,7 @@ public class Exomia.Network.UDP.UdpClientEap
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpClientEap(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclienteap">Exomia.Network.UDP.UdpClientEap</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpClientEap(<code>UInt16</code> expectedMaxPayloadSize = 65482)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpclienteap">Exomia.Network.UDP.UdpClientEap</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -73,7 +73,7 @@ public abstract class Exomia.Network.UDP.UdpServerApmBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpServerApmBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpserverapmbase`1">Exomia.Network.UDP.UdpServerApmBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpServerApmBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> expectedMaxPayloadSize = 65482)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpserverapmbase`1">Exomia.Network.UDP.UdpServerApmBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -93,7 +93,7 @@ public abstract class Exomia.Network.UDP.UdpServerBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpServerBase`1(<code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpServerBase`1(<code>UInt16</code> expectedMaxPayloadSize = 65482)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Properties
@@ -136,7 +136,7 @@ public abstract class Exomia.Network.UDP.UdpServerEapBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> UdpServerEapBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> expectedMaxPayloadSize = 65510)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> UdpServerEapBase`1(<code>UInt16</code> expectedMaxClients, <code>UInt16</code> expectedMaxPayloadSize = 65482)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.UDP#udpservereapbase`1">Exomia.Network.UDP.UdpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
