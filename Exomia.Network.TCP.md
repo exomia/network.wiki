@@ -35,6 +35,8 @@ public abstract class Exomia.Network.TCP.TcpClientBase
 ___
 ## Fields
 
+<details><summary><code>Byte[]</code> _bufferRead</summary><h3>Summary:</h3><p>The buffer read.</p><hr /></details>
+<details><summary><code>CircularBuffer</code> _circularBuffer</summary><h3>Summary:</h3><p>Buffer for circular data.</p><hr /></details>
 <details><summary><code>UInt16</code> _payloadSize</summary><h3>Summary:</h3><p>Size of the payload.</p><hr /></details>
 
 ___
@@ -45,6 +47,7 @@ ___
 ___
 ## Methods
 
+<details><summary><code>void</code> Receive(<code>Byte[]</code> buffer, <code>Int32</code> bytesTransferred)</summary><h3>Summary:</h3><p>Receives.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - The buffer.</li><li><code>bytesTransferred</code> - The bytes transferred.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
 
 ___
@@ -117,6 +120,7 @@ ___
 
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnAfterClientDisconnect(<code>TServerClient</code> client)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)<br /></dl>
+<details><summary><code>void</code> Receive(<code>Socket</code> socket, <code>Byte[]</code> buffer, <code>Int32</code> bytesTransferred, <code>ServerClientStateObject<TServerClient></code> state)</summary><h3>Summary:</h3><p>Receives.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - The socket.</li><li><code>buffer</code> - The buffer.</li><li><code>bytesTransferred</code> - The bytes transferred.</li><li><code>state</code> - The state.</li></ul></p><hr /></details>
 
 ___
 # <code>TcpServerClientBase</code>
