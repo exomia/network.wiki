@@ -24,8 +24,8 @@ ___
 ## Properties
 
 <details><summary><code>UInt16</code> MaxPayloadSize</summary><h3>Summary:</h3><p>Gets the maximum size of the payload.</p><hr /></details>
-<details><summary><code>Int32</code> Port</summary><h3>Summary:</h3><p>Port.</p><hr /></details>
-<details><summary><code>String</code> ServerAddress</summary><h3>Summary:</h3><p>ServerAddress.</p><hr /></details>
+<details><summary><code>Int32</code> Port</summary><h3>Summary:</h3><p>Gets the port.</p><hr /></details>
+<details><summary><code>String</code> ServerAddress</summary><h3>Summary:</h3><p>Gets the server address.</p><hr /></details>
 
 ___
 ## Events
