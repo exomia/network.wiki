@@ -20,6 +20,10 @@
 - [<code>ConnectPacket</code>](Exomia.Network.DefaultPackets#connectpacket)
 - [<code>PingPacket</code>](Exomia.Network.DefaultPackets#pingpacket)
 
+## [Exomia.Network.Exceptions](Exomia.Network.Exceptions)
+
+- [<code>NotConnectedException</code>](Exomia.Network.Exceptions#notconnectedexception)
+
 ## [Exomia.Network.Extensions.Class](Exomia.Network.Extensions.Class)
 
 - [<code>ClassExtensions</code>](Exomia.Network.Extensions.Class#classextensions)
