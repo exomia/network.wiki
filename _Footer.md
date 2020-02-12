@@ -1,3 +1,3 @@
 *** 
 #### auto generated wiki!<br/>all changes can be removed within next update
-_Copyright (c) 2019 exomia_
+_Copyright (c) 2020 exomia_

@@ -9,12 +9,11 @@ public abstract class Exomia.Network.ClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ClientBase(<code>Byte</code> listenerCount = 1)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#clientbase">Exomia.Network.ClientBase</a> class.</p><h3>Parameter:</h3><p><ul><li><code>listenerCount</code> - (Optional) The listener count.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ClientBase(<code>Byte</code> listenerCount = 1)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>listenerCount</code> - (Optional) The listener count.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
-<details><summary><code>BigDataHandler</code> _bigDataHandler</summary><h3>Summary:</h3><p>The big data handler.</p><hr /></details>
 <details><summary><code>Socket</code> _clientSocket</summary><h3>Summary:</h3><p>The client socket.</p><hr /></details>
 <details><summary><code>CompressionMode</code> _compressionMode</summary><h3>Summary:</h3><p>The compression mode.</p><hr /></details>
 <details><summary><code>EncryptionMode</code> _encryptionMode</summary><h3>Summary:</h3><p>The encryption mode.</p><hr /></details>
@@ -46,7 +45,7 @@ ___
 <details><summary><code>void</code> AddCommand(<code>DeserializePacketHandler<Object></code> deserialize, <code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>add commands deserializers.</p><h3>Parameter:</h3><p><ul><li><code>deserialize</code> - The deserialize handler.</li><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
 <details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>DataReceivedHandler</code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - The callback.</li></ul></p><hr /></details>
 <details><summary><code>SendError</code> BeginSendData(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
-<details><summary><code>void</code> Configure()</summary><h3>Summary:</h3><p>Called after the <a href="Exomia.Network.ClientBase.Connect(System.Net.IPAddress[],System.Int32,System.Action{Exomia.Network.ClientBase},System#int32)">Exomia.Network.ClientBase.Connect(System.Net.IPAddress[],System.Int32,System.Action{Exomia.Network.ClientBase},System.Int32)</a> method directly after the socket is successfully created.</p><hr /></details>
+<details><summary><code>void</code> Configure()</summary><h3>Summary:</h3><p>Called after the <br />                method directly after the socket is successfully created.</p><hr /></details>
 <details><summary><code>Boolean</code> Connect(<code>IPAddress[]</code> ipAddresses, <code>Int32</code> port, <code>Action<ClientBase></code> overwriteConfigure = null, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>ipAddresses</code> - The ip addresses.</li><li><code>port</code> - The port.</li><li><code>overwriteConfigure</code> - (Optional) Overwrite the default configuration.</li><li><code>timeout</code> - (Optional) The timeout in seconds</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> Connect(<code>String</code> serverAddress, <code>Int32</code> port, <code>Action<ClientBase></code> overwriteConfigure = null, <code>Int32</code> timeout = 10)</summary><h3>Summary:</h3><p>try's to connect the client to a server.</p><h3>Parameter:</h3><p><ul><li><code>serverAddress</code> - The server address.</li><li><code>port</code> - The port.</li><li><code>overwriteConfigure</code> - (Optional) Overwrite the default configuration.</li><li><code>timeout</code> - (Optional) The timeout in seconds</li></ul></p><hr /></details>
 <details><summary><code>void</code> DeserializeData(<code>DeserializePacketInfo&</code> deserializePacketInfo)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>deserializePacketInfo</code> - Information describing the deserialize packet.</li></ul></p><hr /></details>
@@ -90,7 +89,7 @@ ___
 ___
 # <code>CompressionMode</code>
 
-Values that represent CompressionMode.  MASK 0b00111000.
+Values that represent CompressionMode.<br />                MASK 0b00111000.
 ```csharp
 public enum Exomia.Network.CompressionMode
     : Enum, IComparable, IFormattable, IConvertible
@@ -128,7 +127,7 @@ public enum Exomia.Network.DisconnectReason
 ___
 # <code>EncryptionMode</code>
 
-Values that represent EncryptionMode.  MASK 0b00000111.
+Values that represent EncryptionMode.<br />                MASK 0b00000111.
 ```csharp
 public enum Exomia.Network.EncryptionMode
     : Enum, IComparable, IFormattable, IConvertible
@@ -224,7 +223,7 @@ public struct Exomia.Network.Packet
 
 ## Constructors
 
-<details><summary><code>.ctor</code> Packet(<code>Byte[]</code> buffer, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#packet">Exomia.Network.Packet</a> struct.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - The buffer.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Packet(<code>Byte[]</code> buffer, <code>Int32</code> offset, <code>Int32</code> length)</summary><h3>Summary:</h3><p>Initializes a new instance of the  struct.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - The buffer.</li><li><code>offset</code> - The offset.</li><li><code>length</code> - The length.</li></ul></p><hr /></details>
 
 ___
 ## Fields
@@ -250,7 +249,7 @@ public struct Exomia.Network.Response<TResult>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> Response`1(<code>TResult&</code> result, <code>SendError</code> sendError)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#response`1">Exomia.Network.Response`1</a> struct.</p><h3>Parameter:</h3><p><ul><li><code>result</code> - The result.</li><li><code>sendError</code> - The send error.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Response`1(<code>TResult&</code> result, <code>SendError</code> sendError)</summary><h3>Summary:</h3><p>Initializes a new instance of the  struct.</p><h3>Parameter:</h3><p><ul><li><code>result</code> - The result.</li><li><code>sendError</code> - The send error.</li></ul></p><hr /></details>
 
 ___
 ## Fields
@@ -288,12 +287,11 @@ public abstract class Exomia.Network.ServerBase<T, TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ServerBase`2(<code>Byte</code> listenerCount = 1)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverbase`2">Exomia.Network.ServerBase`2</a> class.</p><h3>Parameter:</h3><p><ul><li><code>listenerCount</code> - (Optional) The listener count.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ServerBase`2(<code>Byte</code> listenerCount = 1)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>listenerCount</code> - (Optional) The listener count.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
-<details><summary><code>BigDataHandler</code> _bigDataHandler</summary><h3>Summary:</h3><p>The big data handler.</p><hr /></details>
 <details><summary><code>Dictionary<T, TServerClient></code> _clients</summary><h3>Summary:</h3><p>The clients.</p><hr /></details>
 <details><summary><code>CompressionMode</code> _compressionMode</summary><h3>Summary:</h3><p>The compression mode.</p><hr /></details>
 <details><summary><code>EncryptionMode</code> _encryptionMode</summary><h3>Summary:</h3><p>The encryption mode.</p><hr /></details>
@@ -325,14 +323,14 @@ ___
 
 <details><summary><code>void</code> AddCommand(<code>DeserializePacketHandler<Object></code> deserialize, <code>UInt32[]</code> commandIDs)</summary><h3>Summary:</h3><p>add commands deserializers.</p><h3>Parameter:</h3><p><ul><li><code>deserialize</code> - The deserialize handler.</li><li><code>commandIDs</code> - A variable-length parameters list containing command ids.</li></ul></p><hr /></details>
 <details><summary><code>void</code> AddDataReceivedCallback(<code>UInt32</code> commandID, <code>ClientDataReceivedHandler<TServerClient></code> callback)</summary><h3>Summary:</h3><p>add a data received callback.</p><h3>Parameter:</h3><p><ul><li><code>commandID</code> - Identifier for the command.</li><li><code>callback</code> - ClientDataReceivedHandler{Socket|Endpoint}</li></ul></p><hr /></details>
-<details><summary><code>void</code> Configure()</summary><h3>Summary:</h3><p>Called after the <a href="Exomia.Network.ServerBase`2.Run(System.Int32,System.Action{Exomia.Network#serverbase{`0,`1}})">Exomia.Network.ServerBase`2.Run(System.Int32,System.Action{Exomia.Network.ServerBase{`0,`1}})</a> method directly after the socket is successfully created.</p><hr /></details>
+<details><summary><code>void</code> Configure()</summary><h3>Summary:</h3><p>Called after the  method directly after the socket is successfully created.</p><hr /></details>
 <details><summary><code>Boolean</code> CreateServerClient(<code>TServerClient&</code> serverClient)</summary><h3>Summary:</h3><p>Create a new ServerClient than a client connects.</p><h3>Parameter:</h3><p><ul><li><code>serverClient</code> - [out] out new ServerClient.</li></ul></p><hr /></details>
 <details><summary><code>void</code> DeserializeData(<code>T</code> arg0, <code>DeserializePacketInfo&</code> deserializePacketInfo)</summary><h3>Summary:</h3><p>Deserialize data.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>deserializePacketInfo</code> - Information describing the deserialize packet.</li></ul></p><hr /></details>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 <details><summary><code>void</code> InvokeClientDisconnect(<code>T</code> arg0, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>arg0</code> - Socket|Endpoint.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> InvokeClientDisconnect(<code>TServerClient</code> client, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Executes the client disconnect on a different thread, and waits for the result.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
-<details><summary><code>void</code> OnAfterClientDisconnect(<code>TServerClient</code> client)</summary><h3>Summary:</h3><p>called after <a href="Exomia.Network.ServerBase`2.InvokeClientDisconnect(`1,Exomia.Network#disconnectreason)">Exomia.Network.ServerBase`2.InvokeClientDisconnect(`1,Exomia.Network.DisconnectReason)</a>.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnAfterClientDisconnect(<code>TServerClient</code> client)</summary><h3>Summary:</h3><p>called after .</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnClientConnected(<code>TServerClient</code> client)</summary><h3>Summary:</h3><p>Called than a new client is connected.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnClientDisconnected(<code>TServerClient</code> client, <code>DisconnectReason</code> reason)</summary><h3>Summary:</h3><p>Called then the client is disconnected.</p><h3>Parameter:</h3><p><ul><li><code>client</code> - The client.</li><li><code>reason</code> - DisconnectReason.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
@@ -369,7 +367,7 @@ public abstract class Exomia.Network.ServerClientBase<T>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> ServerClientBase`1()</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network#serverclientbase`1">Exomia.Network.ServerClientBase`1</a> class.</p><hr /></details>
+<details><summary><code>.ctor</code> ServerClientBase`1()</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><hr /></details>
 
 ___
 ## Fields

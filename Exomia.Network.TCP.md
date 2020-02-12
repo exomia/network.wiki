@@ -9,7 +9,7 @@ public class Exomia.Network.TCP.TcpClientApm
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpClientApm(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.TCP#tcpclientapm">Exomia.Network.TCP.TcpClientApm</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpClientApm(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -30,11 +30,12 @@ public abstract class Exomia.Network.TCP.TcpClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpClientBase(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.TCP#tcpserverbase`1">Exomia.Network.TCP.TcpServerBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpClientBase(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
+<details><summary><code>BigDataHandler<Int32></code> _bigDataHandler</summary><h3>Summary:</h3><p>The big data handler.</p><hr /></details>
 <details><summary><code>Byte[]</code> _bufferRead</summary><h3>Summary:</h3><p>The buffer read.</p><hr /></details>
 <details><summary><code>CircularBuffer</code> _circularBuffer</summary><h3>Summary:</h3><p>Buffer for circular data.</p><hr /></details>
 <details><summary><code>UInt16</code> _payloadSize</summary><h3>Summary:</h3><p>Size of the payload.</p><hr /></details>
@@ -47,7 +48,8 @@ ___
 ___
 ## Methods
 
-<details><summary><code>void</code> Configure()</summary><h3>Summary:</h3><p>Called after the <a href="Exomia.Network.ClientBase.Connect(System.Net.IPAddress[],System.Int32,System.Action{Exomia.Network.ClientBase},System#int32)">Exomia.Network.ClientBase.Connect(System.Net.IPAddress[],System.Int32,System.Action{Exomia.Network.ClientBase},System.Int32)</a> method directly after the socket is successfully created.</p><hr /></details>
+<details><summary><code>void</code> Configure()</summary><h3>Summary:</h3><p>Called after the <br />                method directly after the socket is successfully created.</p><hr /></details>
+<details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
 <details><summary><code>void</code> Receive(<code>Byte[]</code> buffer, <code>Int32</code> bytesTransferred)</summary><h3>Summary:</h3><p>Receives.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - The buffer.</li><li><code>bytesTransferred</code> - The bytes transferred.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
 
@@ -63,7 +65,7 @@ public class Exomia.Network.TCP.TcpClientEap
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpClientEap(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.TCP#tcpclienteap">Exomia.Network.TCP.TcpClientEap</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpClientEap(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -84,7 +86,7 @@ public abstract class Exomia.Network.TCP.TcpServerApmBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpServerApmBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.TCP#tcpserverapmbase`1">Exomia.Network.TCP.TcpServerApmBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpServerApmBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -104,7 +106,7 @@ public abstract class Exomia.Network.TCP.TcpServerBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpServerBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.TCP#tcpserverbase`1">Exomia.Network.TCP.TcpServerBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpServerBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Fields
@@ -155,7 +157,7 @@ public abstract class Exomia.Network.TCP.TcpServerEapBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpServerEapBase`1(<code>UInt16</code> expectedMaxClients = 32, <code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Network.TCP#tcpservereapbase`1">Exomia.Network.TCP.TcpServerEapBase`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - (Optional) The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpServerEapBase`1(<code>UInt16</code> expectedMaxClients = 32, <code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - (Optional) The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
