@@ -9,14 +9,14 @@ public class Exomia.Network.TCP.TcpClientApm
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpClientApm(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpClientApm(<code>UInt16</code> expectedMaxPayloadSize = 57320)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<details><summary><code>SendError</code> BeginSendData(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> BeginSend(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
-<details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> ReceiveAsync()<br /></dl>
 
 ___
 # <code>TcpClientBase</code>
@@ -30,28 +30,28 @@ public abstract class Exomia.Network.TCP.TcpClientBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpClientBase(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpClientBase(<code>UInt16</code> expectedMaxPayloadSize = 57320)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
-<details><summary><code>BigDataHandler<Int32></code> _bigDataHandler</summary><h3>Summary:</h3><p>The big data handler.</p><hr /></details>
-<details><summary><code>Byte[]</code> _bufferRead</summary><h3>Summary:</h3><p>The buffer read.</p><hr /></details>
-<details><summary><code>CircularBuffer</code> _circularBuffer</summary><h3>Summary:</h3><p>Buffer for circular data.</p><hr /></details>
-<details><summary><code>UInt16</code> _payloadSize</summary><h3>Summary:</h3><p>Size of the payload.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>BigDataHandler<Int32></code> _bigDataHandler<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Byte[]</code> _bufferRead<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>CircularBuffer</code> _circularBuffer<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>UInt16</code> _payloadSize<br /></dl>
 
 ___
 ## Properties
 
-<details><summary><code>UInt16</code> MaxPayloadSize</summary><h3>Summary:</h3><p>Gets the maximum size of the payload.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>UInt16</code> MaxPayloadSize<br /></dl>
 
 ___
 ## Methods
 
 <details><summary><code>void</code> Configure()</summary><h3>Summary:</h3><p>Called after the <br />                method directly after the socket is successfully created.</p><hr /></details>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
-<details><summary><code>void</code> Receive(<code>Byte[]</code> buffer, <code>Int32</code> bytesTransferred)</summary><h3>Summary:</h3><p>Receives.</p><h3>Parameter:</h3><p><ul><li><code>buffer</code> - The buffer.</li><li><code>bytesTransferred</code> - The bytes transferred.</li></ul></p><hr /></details>
-<details><summary><code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)</summary><h3>Summary:</h3><p>Attempts to create socket.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - [out] The socket.</li></ul></p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Receive(<code>Byte[]</code> buffer, <code>Int32</code> bytesTransferred)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> TryCreateSocket(<code>Socket&</code> socket)<br /></dl>
 
 ___
 # <code>TcpClientEap</code>
@@ -65,14 +65,14 @@ public class Exomia.Network.TCP.TcpClientEap
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpClientEap(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpClientEap(<code>UInt16</code> expectedMaxPayloadSize = 57320)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<details><summary><code>SendError</code> BeginSendData(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
+<details><summary><code>SendError</code> BeginSend(<code>PacketInfo&</code> packetInfo)</summary><h3>Summary:</h3><p>Begins send data.</p><h3>Parameter:</h3><p><ul><li><code>packetInfo</code> - Information describing the packet.</li></ul></p><hr /></details>
 <details><summary><code>void</code> OnDispose(<code>Boolean</code> disposing)</summary><h3>Summary:</h3><p>OnDispose.</p><h3>Parameter:</h3><p><ul><li><code>disposing</code> - disposing.</li></ul></p><hr /></details>
-<details><summary><code>void</code> ReceiveAsync()</summary><h3>Summary:</h3><p>Receive asynchronous.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> ReceiveAsync()<br /></dl>
 
 ___
 # <code>TcpServerApmBase<TServerClient></code>
@@ -86,13 +86,13 @@ public abstract class Exomia.Network.TCP.TcpServerApmBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpServerApmBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpServerApmBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57320)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
-<details><summary><code>void</code> ListenAsync()</summary><h3>Summary:</h3><p>Listen asynchronous.</p><hr /></details>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>Socket</code> arg0, <code>PacketInfo&</code> packetInfo)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> BeginSendTo(<code>Socket</code> arg0, <code>PacketInfo&</code> packetInfo)<br /></dl>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> ListenAsync()<br /></dl>
 
 ___
 # <code>TcpServerBase<TServerClient></code>
@@ -106,12 +106,12 @@ public abstract class Exomia.Network.TCP.TcpServerBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpServerBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpServerBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57320)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Fields
 
-<details><summary><code>UInt16</code> _payloadSize</summary><h3>Summary:</h3><p>Size of the payload.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>UInt16</code> _payloadSize<br /></dl>
 
 ___
 ## Properties
@@ -124,7 +124,7 @@ ___
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Configure()<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> OnAfterClientDisconnect(<code>TServerClient</code> client)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)<br /></dl>
-<details><summary><code>void</code> Receive(<code>Socket</code> socket, <code>Byte[]</code> buffer, <code>Int32</code> bytesTransferred, <code>ServerClientStateObject<TServerClient></code> state)</summary><h3>Summary:</h3><p>Receives.</p><h3>Parameter:</h3><p><ul><li><code>socket</code> - The socket.</li><li><code>buffer</code> - The buffer.</li><li><code>bytesTransferred</code> - The bytes transferred.</li><li><code>state</code> - The state.</li></ul></p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Receive(<code>Socket</code> socket, <code>Byte[]</code> buffer, <code>Int32</code> bytesTransferred, <code>ServerClientStateObject<TServerClient></code> state)<br /></dl>
 
 ___
 # <code>TcpServerClientBase</code>
@@ -157,12 +157,12 @@ public abstract class Exomia.Network.TCP.TcpServerEapBase<TServerClient>
 
 ## Constructors
 
-<details><summary><code>.ctor</code> TcpServerEapBase`1(<code>UInt16</code> expectedMaxClients = 32, <code>UInt16</code> expectedMaxPayloadSize = 57318)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxClients</code> - (Optional) The expected maximum clients.</li><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> TcpServerEapBase`1(<code>UInt16</code> expectedMaxPayloadSize = 57320)</summary><h3>Summary:</h3><p>Initializes a new instance of the  class.</p><h3>Parameter:</h3><p><ul><li><code>expectedMaxPayloadSize</code> - (Optional) Size of the expected maximum payload.</li></ul></p><hr /></details>
 
 ___
 ## Methods
 
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> BeginSendTo(<code>Socket</code> arg0, <code>PacketInfo&</code> packetInfo)<br /></dl>
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> ListenAsync()<br /></dl>
-<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>SendError</code> SendTo(<code>Socket</code> arg0, <code>PacketInfo&</code> packetInfo)<br /></dl>
 
 ___
