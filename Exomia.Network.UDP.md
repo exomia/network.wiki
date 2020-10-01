@@ -116,7 +116,7 @@ ___
 ## Methods
 
 <dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Configure()<br /></dl>
-<details><summary><code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)</summary><h3>Summary:</h3><p>Executes the run action.</p><h3>Parameter:</h3><p><ul><li><code>port</code> - The port.</li><li><code>listener</code> - [out] The listener.</li></ul></p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>Boolean</code> OnRun(<code>Int32</code> port, <code>Socket&</code> listener)<br /></dl>
 
 ___
 # <code>UdpServerClientBase</code>
